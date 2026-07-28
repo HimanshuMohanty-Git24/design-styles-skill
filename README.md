@@ -52,13 +52,53 @@ Copy-Item -Recurse skills\design-dna $HOME\.cursor\skills\
 
 ---
 
-## Usage
+## Commands
+
+Type `/` in Cursor, Claude Code, or any Agent Skills–compatible chat to invoke **design-dna**. Natural-language prompts work too — these slash forms are shortcuts.
+
+| Command | What it does |
+|---------|----------------|
+| `/design-dna` | **Main entry** — read the brief, pick a named style, load its DNA, apply tokens consistently |
+| `/design-dna pick` | Recommend **2–3 styles** for a product/domain/mood (reads `domain-index.md` + `category-index.md`) |
+| `/design-dna apply <style>` | **Lock one style** and output the full contract: tokens, do/don't, reference image, prompt line |
+| `/design-dna domain <industry>` | Pick by industry — e.g. `health`, `finance`, `saas`, `indian-d2c`, `gaming`, `fashion` |
+| `/design-dna category <name>` | Pick by category — e.g. `indian-heritage`, `modern-tech`, `editorial-brand`, `retro-nostalgia` |
+| `/design-dna style <name\|slug\|id>` | Deep-read one style — e.g. `japandi`, `51-madhubani`, `71-liquid-glass` |
+| `/design-dna browse` | Open the [live catalog](https://himanshumohanty-git24.github.io/design-dna-skill/) or list/filter all 100 styles |
+| `/design-dna tokens <style>` | Extract **design tokens** — colors, typefaces, density, radius, textures |
+| `/design-dna prompt <style>` | Generate a **prompt starter** for UI, branding, or image generation |
+| `/design-dna hybrid` | **Indian + modern UI** — Contemporary Desi base with heritage motifs as accents only |
+
+### Examples
+
+```
+/design-dna for an Indian fintech app landing page
+/design-dna pick wellness startup, calm and trustworthy
+/design-dna apply Japandi
+/design-dna domain finance
+/design-dna category indian-heritage
+/design-dna style madhubani
+/design-dna tokens liquid-glass
+/design-dna prompt bento-box for a SaaS dashboard
+/design-dna hybrid — modern Bharat D2C with Warli accents
+```
+
+### What the agent does
+
+1. **Pick** a named style (not vague adjectives) via domain, category, or direct name
+2. **Read** the style markdown + reference image in `skills/design-dna/`
+3. **Lock** tokens and produce do/don't rules
+4. **Apply** consistently across UI, branding, or generative prompts
+
+---
+
+## Usage (natural language)
 
 - “Use **design-dna** — pick a style for an Indian fintech app”
 - “Build a wellness site in Japandi / Wabi Sabi”
-- `/design-dna for a luxury fashion brand`
+- “Lock design DNA for a luxury fashion brand”
 
-The agent should: **pick a named style → read markdown + image → lock tokens → stay consistent**.
+Same as the slash commands above — the agent should: **pick a named style → read markdown + image → lock tokens → stay consistent**.
 
 ---
 

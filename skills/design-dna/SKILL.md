@@ -33,6 +33,23 @@ Pick a **named style**, load its **DNA** (elements, mood, tokens), apply it cons
 
 See [category-index.md](category-index.md).
 
+## Commands
+
+Slash commands (Cursor, Claude Code, Agent Skills) and natural-language equivalents:
+
+| Command | Action |
+|---------|--------|
+| `/design-dna` | Main entry — pick style for brief, load DNA, apply consistently |
+| `/design-dna pick` | Recommend 2–3 styles for domain + mood |
+| `/design-dna apply <style>` | Lock style → tokens, do/don't, reference, prompt line |
+| `/design-dna domain <industry>` | Pick via [domain-index.md](domain-index.md) |
+| `/design-dna category <name>` | Pick via [category-index.md](category-index.md) |
+| `/design-dna style <name\|slug\|id>` | Deep-read one file in [styles/](styles/) + reference image |
+| `/design-dna browse` | List/filter styles or use [live catalog](https://himanshumohanty-git24.github.io/design-dna-skill/) |
+| `/design-dna tokens <style>` | Output color, type, density, radius, texture tokens |
+| `/design-dna prompt <style>` | Generate UI/branding/image prompt starter |
+| `/design-dna hybrid` | Contemporary Desi + heritage motif accents (not full pastiche) |
+
 ## Workflow
 
 1. **Identify domain + mood + culture** (e.g. Indian fintech, wellness, SaaS).
