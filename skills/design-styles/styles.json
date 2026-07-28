@@ -1,0 +1,4584 @@
+{
+  "source": {
+    "title": "50 Design Styles Every Designer Should Know for Better Prompting",
+    "author": "Himanshu Bhardwaj",
+    "publication": "UX Planet",
+    "url": "https://uxplanet.org/50-design-styles-every-designer-should-know-for-better-prompting-56c09d55db62",
+    "published": "2025-08-01",
+    "expanded": {
+      "note": "Expanded beyond the original UX Planet 50 with Indian heritage, modern tech, and global styles. New reference cards are generated visual DNA summaries (not from the original article).",
+      "added_count": 50,
+      "total": 100
+    },
+    "package": {
+      "name": "design-styles",
+      "format": "agent-skills",
+      "install": "npx skills add <owner>/<repo>@design-styles -g -y"
+    }
+  },
+  "cover_image": "references/images/00-cover.jpg",
+  "styles": [
+    {
+      "id": 1,
+      "slug": "neoclassical",
+      "name": "Neoclassical",
+      "description": "Neoclassical design is rooted in the grandeur of classical antiquity. It revives Greco-Roman ideals like order, symmetry, and refined elegance. Often used in architecture and interiors, it's now echoed in UI and brand design to communicate tradition and authority.",
+      "core_elements": [
+        "Serif fonts",
+        "columns",
+        "laurel wreaths",
+        "marble textures",
+        "gold accents",
+        "symmetry",
+        "muted palettes"
+      ],
+      "mood": "Formal, timeless, noble",
+      "best_for": [
+        "luxury brands",
+        "museums",
+        "heritage products",
+        "academic publications"
+      ],
+      "domains": [
+        "luxury",
+        "heritage",
+        "education",
+        "law",
+        "finance-premium"
+      ],
+      "tags": [
+        "classical",
+        "elegant",
+        "symmetric",
+        "formal"
+      ],
+      "image": "references/images/01-neoclassical.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*k1t015KDXp45iwzb7rrD6w.png",
+      "medium_id": "1*k1t015KDXp45iwzb7rrD6w.png",
+      "category": "classical-ornamental"
+    },
+    {
+      "id": 2,
+      "slug": "baroque",
+      "name": "Baroque",
+      "description": "Baroque design is opulent, emotional, and dramatic. Emerging from 17th-century Europe, it thrives on excess — ornamentation, grandeur, and a theatrical sense of movement. In digital design, it shows up in highly decorative interfaces or dramatic visuals meant to awe.",
+      "core_elements": [
+        "Flourishes",
+        "deep shadows",
+        "gold leaf",
+        "religious or mythological motifs",
+        "rich textiles",
+        "high contrast"
+      ],
+      "mood": "Regal, ornate, celebratory",
+      "best_for": [
+        "event invitations",
+        "premium packaging",
+        "lavish editorial designs"
+      ],
+      "domains": [
+        "luxury",
+        "events",
+        "editorial",
+        "fashion"
+      ],
+      "tags": [
+        "ornate",
+        "dramatic",
+        "opulent"
+      ],
+      "image": "references/images/02-baroque.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*uEYZzXF5O9l9huDmoxsHNQ.png",
+      "medium_id": "1*uEYZzXF5O9l9huDmoxsHNQ.png",
+      "category": "classical-ornamental"
+    },
+    {
+      "id": 3,
+      "slug": "aurora",
+      "name": "Aurora",
+      "description": "Inspired by the northern lights, Aurora style features flowing, iridescent gradients and dreamy abstractions. It's futuristic yet soft, often used in ambient digital designs or cosmic brand visuals. It reflects a sense of wonder and fluid motion.",
+      "core_elements": [
+        "Iridescent gradients",
+        "blur effects",
+        "soft glows",
+        "translucent overlays",
+        "organic wave forms"
+      ],
+      "mood": "Dreamy, futuristic, meditative",
+      "best_for": [
+        "wellness apps",
+        "tech product launches",
+        "spiritual themes"
+      ],
+      "domains": [
+        "wellness",
+        "health",
+        "tech",
+        "spirituality",
+        "saas"
+      ],
+      "tags": [
+        "gradient",
+        "glow",
+        "soft",
+        "futuristic"
+      ],
+      "image": "references/images/03-aurora.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*UxV_n0HmNpvBPfM68mdieA.png",
+      "medium_id": "1*UxV_n0HmNpvBPfM68mdieA.png",
+      "category": "modern-tech"
+    },
+    {
+      "id": 4,
+      "slug": "ethereal",
+      "name": "Ethereal",
+      "description": "Ethereal design captures delicacy and transcendence. It feels weightless and otherworldly — like a design made of mist or light. This style emphasizes openness, airiness, and subtle beauty, often with soft pastels and faint textures.",
+      "core_elements": [
+        "Light pastels",
+        "gauzy overlays",
+        "minimal serif fonts",
+        "low contrast",
+        "feathered shadows"
+      ],
+      "mood": "Calm, mystical, romantic",
+      "best_for": [
+        "spiritual brands",
+        "high fashion",
+        "mindfulness interfaces"
+      ],
+      "domains": [
+        "wellness",
+        "health",
+        "fashion",
+        "beauty",
+        "spirituality"
+      ],
+      "tags": [
+        "soft",
+        "airy",
+        "pastel",
+        "calm"
+      ],
+      "image": "references/images/04-ethereal.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*ta2vQckMnfs7l05oc2d_NA.png",
+      "medium_id": "1*ta2vQckMnfs7l05oc2d_NA.png",
+      "category": "nature-wellness"
+    },
+    {
+      "id": 5,
+      "slug": "filigree",
+      "name": "Filigree",
+      "description": "Filigree is a decorative art style characterized by intricate and delicate ornamentation — usually in gold or silver. In design, it translates to fine linework, lacy embellishments, and regal patterns that add an old-world luxury appeal.",
+      "core_elements": [
+        "Delicate line patterns",
+        "metallic inks",
+        "curves",
+        "lace textures",
+        "monogram fonts"
+      ],
+      "mood": "Luxurious, vintage, ceremonial",
+      "best_for": [
+        "heritage branding",
+        "editorial layouts",
+        "luxury packaging"
+      ],
+      "domains": [
+        "luxury",
+        "heritage",
+        "jewelry",
+        "weddings"
+      ],
+      "tags": [
+        "ornate",
+        "metallic",
+        "delicate",
+        "luxury"
+      ],
+      "image": "references/images/05-filigree.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*s38hZiFuA5mKsCiRWFBupg.png",
+      "medium_id": "1*s38hZiFuA5mKsCiRWFBupg.png",
+      "category": "classical-ornamental"
+    },
+    {
+      "id": 6,
+      "slug": "acanthus",
+      "name": "Acanthus",
+      "description": "The Acanthus style is rooted in classical architectural ornamentation, inspired by the acanthus plant's foliage. Commonly seen in Corinthian columns and decorative arts, it symbolizes endurance and elegance. In design, it's used for adding a natural yet regal decorative flourish.",
+      "core_elements": [
+        "Leaf motifs",
+        "flowing curves",
+        "symmetrical vines",
+        "stone textures",
+        "natural greens and golds"
+      ],
+      "mood": "Regal, organic, classical",
+      "best_for": [
+        "wedding invites",
+        "art museum branding",
+        "premium product design"
+      ],
+      "domains": [
+        "luxury",
+        "weddings",
+        "heritage",
+        "beauty"
+      ],
+      "tags": [
+        "botanical",
+        "classical",
+        "ornamental"
+      ],
+      "image": "references/images/06-acanthus.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*Wv3vjM0btR4DcvswArRLYg.png",
+      "medium_id": "1*Wv3vjM0btR4DcvswArRLYg.png",
+      "category": "classical-ornamental"
+    },
+    {
+      "id": 7,
+      "slug": "anthropomorphic",
+      "name": "Anthropomorphic",
+      "description": "Anthropomorphic design gives human traits to non-human forms — objects, animals, or even UI elements. It adds playfulness and relatability, helping users emotionally connect with the design. Often used in mascots, illustrations, and storytelling interfaces.",
+      "core_elements": [
+        "Expressive eyes",
+        "limbs on objects",
+        "character-based icons",
+        "rounded friendly shapes"
+      ],
+      "mood": "Fun, quirky, friendly",
+      "best_for": [
+        "children's products",
+        "gamified UX",
+        "approachable branding"
+      ],
+      "domains": [
+        "education",
+        "kids",
+        "gaming",
+        "consumer",
+        "health-consumer"
+      ],
+      "tags": [
+        "playful",
+        "mascot",
+        "friendly",
+        "character"
+      ],
+      "image": "references/images/07-anthropomorphic.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*EJeuFFiZN-RBI0cVymULIw.png",
+      "medium_id": "1*EJeuFFiZN-RBI0cVymULIw.png",
+      "category": "editorial-brand"
+    },
+    {
+      "id": 8,
+      "slug": "pixel-art",
+      "name": "Pixel Art",
+      "description": "Pixel Art is a nostalgic style that harks back to early computer and video game graphics. Each image is built with visible pixels, creating a retro yet playful aesthetic. It's highly stylized and instantly communicates a love for the analog digital era.",
+      "core_elements": [
+        "Grid-based visuals",
+        "low-res icons",
+        "limited color palettes",
+        "8-bit/16-bit look"
+      ],
+      "mood": "Nostalgic, geeky, fun",
+      "best_for": [
+        "indie games",
+        "retro-themed events",
+        "creative portfolios"
+      ],
+      "domains": [
+        "gaming",
+        "tech",
+        "entertainment",
+        "creative"
+      ],
+      "tags": [
+        "retro",
+        "pixel",
+        "8bit",
+        "nostalgia"
+      ],
+      "image": "references/images/08-pixel-art.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*rEzNQP5u59qs7-XnDLhN-w.png",
+      "medium_id": "1*rEzNQP5u59qs7-XnDLhN-w.png",
+      "category": "retro-nostalgia"
+    },
+    {
+      "id": 9,
+      "slug": "conceptual-sketch",
+      "name": "Conceptual Sketch",
+      "description": "This style mimics rough hand-drawn sketches, often used in ideation or artistic branding. It emphasizes spontaneity and imagination over polish. It gives a behind-the-scenes, raw creative feel.",
+      "core_elements": [
+        "Pencil/ink lines",
+        "crosshatching",
+        "greyscale tones",
+        "annotations",
+        "sketch paper texture"
+      ],
+      "mood": "Experimental, informal, idea-driven",
+      "best_for": [
+        "portfolios",
+        "design journals",
+        "brainstorming tools"
+      ],
+      "domains": [
+        "creative",
+        "education",
+        "productivity",
+        "architecture"
+      ],
+      "tags": [
+        "sketch",
+        "hand-drawn",
+        "raw",
+        "ideation"
+      ],
+      "image": "references/images/09-conceptual-sketch.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*aSt7lvokcQha1FjG7F7HsA.png",
+      "medium_id": "1*aSt7lvokcQha1FjG7F7HsA.png",
+      "category": "experimental"
+    },
+    {
+      "id": 10,
+      "slug": "luxury-typography",
+      "name": "Luxury Typography",
+      "description": "Luxury Typography relies on refined letterforms to exude elegance and class. It often pairs minimalist layout with expressive serif fonts or custom logotypes, allowing typography alone to carry the brand identity.",
+      "core_elements": [
+        "Serif fonts",
+        "high letter spacing",
+        "gold foil",
+        "monochrome palettes",
+        "bespoke ligatures"
+      ],
+      "mood": "Elegant, elite, timeless",
+      "best_for": [
+        "luxury fashion",
+        "beauty brands",
+        "high-end editorial design"
+      ],
+      "domains": [
+        "luxury",
+        "fashion",
+        "beauty",
+        "editorial",
+        "finance-premium"
+      ],
+      "tags": [
+        "typography",
+        "elegant",
+        "minimal",
+        "serif"
+      ],
+      "image": "references/images/10-luxury-typography.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*42WMcAXoLy5yuDx6eczBZQ.png",
+      "medium_id": "1*42WMcAXoLy5yuDx6eczBZQ.png",
+      "category": "editorial-brand"
+    },
+    {
+      "id": 11,
+      "slug": "japandi",
+      "name": "Japandi",
+      "description": "Japandi fuses Japanese minimalism with Scandinavian functionality. It focuses on simplicity, craftsmanship, and nature-inspired serenity. In UI, it translates into calm, decluttered interfaces with neutral tones and soft curves.",
+      "core_elements": [
+        "Light woods",
+        "beige/gray palettes",
+        "clean sans-serif fonts",
+        "minimal icons",
+        "natural materials"
+      ],
+      "mood": "Calm, peaceful, intentional",
+      "best_for": [
+        "lifestyle brands",
+        "home decor",
+        "meditation and wellness apps"
+      ],
+      "domains": [
+        "wellness",
+        "health",
+        "lifestyle",
+        "home",
+        "saas"
+      ],
+      "tags": [
+        "minimal",
+        "calm",
+        "natural",
+        "scandinavian"
+      ],
+      "image": "references/images/11-japandi.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*9P9bOBn5OecNi3hf7L1ItQ.png",
+      "medium_id": "1*9P9bOBn5OecNi3hf7L1ItQ.png",
+      "category": "nature-wellness"
+    },
+    {
+      "id": 12,
+      "slug": "memphis",
+      "name": "Memphis",
+      "description": "Memphis design is bold, loud, and unapologetically fun. Originating in the 1980s, it throws rules out the window with geometric shapes, high contrast colors, and abstract patterns. It's playful, rebellious, and full of attitude.",
+      "core_elements": [
+        "Squiggles",
+        "bright primaries",
+        "grids",
+        "clashing colors",
+        "block shapes",
+        "cartoonish motifs"
+      ],
+      "mood": "Youthful, quirky, anti-establishment",
+      "best_for": [
+        "creative brands",
+        "event posters",
+        "retro fashion"
+      ],
+      "domains": [
+        "creative",
+        "entertainment",
+        "fashion",
+        "events"
+      ],
+      "tags": [
+        "bold",
+        "geometric",
+        "playful",
+        "80s"
+      ],
+      "image": "references/images/12-memphis.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*9GhGsesbTAgI-PjZ6EDBTg.png",
+      "medium_id": "1*9GhGsesbTAgI-PjZ6EDBTg.png",
+      "category": "retro-nostalgia"
+    },
+    {
+      "id": 13,
+      "slug": "bohemian",
+      "name": "Bohemian",
+      "description": "Bohemian design embraces artistic freedom and earthy charm. It's eclectic, globally inspired, and layered with patterns, textiles, and natural elements. In digital spaces, it evokes free-spirited lifestyles and wanderlust.",
+      "core_elements": [
+        "Rich textures",
+        "mandalas",
+        "jewel tones",
+        "ethnic prints",
+        "script fonts",
+        "organic materials"
+      ],
+      "mood": "Free, soulful, eclectic",
+      "best_for": [
+        "handmade products",
+        "travel brands",
+        "artisanal markets"
+      ],
+      "domains": [
+        "travel",
+        "lifestyle",
+        "artisan",
+        "wellness"
+      ],
+      "tags": [
+        "eclectic",
+        "earthy",
+        "textured",
+        "free-spirited"
+      ],
+      "image": "references/images/13-bohemian.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*V5Y7XjLsDoGGRw1-6MBiJw.png",
+      "medium_id": "1*V5Y7XjLsDoGGRw1-6MBiJw.png",
+      "category": "cultural-folk"
+    },
+    {
+      "id": 14,
+      "slug": "shabby-chic",
+      "name": "Shabby Chic",
+      "description": "Shabby Chic combines vintage charm with feminine elegance. It often showcases distressed finishes, florals, and pastel tones. The aesthetic is lived-in yet curated, offering soft nostalgia.",
+      "core_elements": [
+        "Whitewashed textures",
+        "faded florals",
+        "cursive typography",
+        "lace",
+        "soft pinks and blues"
+      ],
+      "mood": "Romantic, cozy, nostalgic",
+      "best_for": [
+        "weddings",
+        "vintage boutiques",
+        "home decor"
+      ],
+      "domains": [
+        "weddings",
+        "home",
+        "lifestyle",
+        "beauty"
+      ],
+      "tags": [
+        "vintage",
+        "feminine",
+        "pastel",
+        "romantic"
+      ],
+      "image": "references/images/14-shabby-chic.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*BnYQjwg5Cmedw2kf0hGqkA.png",
+      "medium_id": "1*BnYQjwg5Cmedw2kf0hGqkA.png",
+      "category": "cultural-folk"
+    },
+    {
+      "id": 15,
+      "slug": "farmhouse-cottagecore",
+      "name": "Farmhouse / Cottagecore",
+      "description": "Cottagecore is a romanticization of rural life, rooted in simplicity, nature, and slow living. It often uses handmade textures and vintage rural motifs. Farmhouse adds a more rustic, American countryside twist.",
+      "core_elements": [
+        "Florals",
+        "gingham",
+        "wood textures",
+        "antique finishes",
+        "serif or hand-drawn type"
+      ],
+      "mood": "Cozy, nostalgic, wholesome",
+      "best_for": [
+        "lifestyle blogs",
+        "recipe sites",
+        "rustic home brands"
+      ],
+      "domains": [
+        "food",
+        "lifestyle",
+        "home",
+        "wellness"
+      ],
+      "tags": [
+        "rustic",
+        "cozy",
+        "nature",
+        "wholesome"
+      ],
+      "image": "references/images/15-farmhouse-cottagecore.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*-2PAffHn1ABeGuGwSUiWxA.png",
+      "medium_id": "1*-2PAffHn1ABeGuGwSUiWxA.png",
+      "category": "nature-wellness"
+    },
+    {
+      "id": 16,
+      "slug": "victorian",
+      "name": "Victorian",
+      "description": "Victorian design is grand, elaborate, and deeply ornate, stemming from the aesthetics of the 19th-century British monarchy. It reflects wealth, refinement, and a love for detail — often used today for vintage or historical storytelling.",
+      "core_elements": [
+        "Ornate serif fonts",
+        "damask patterns",
+        "deep reds and greens",
+        "gilded frames",
+        "heavy florals"
+      ],
+      "mood": "Opulent, historical, romantic",
+      "best_for": [
+        "book covers",
+        "tea brands",
+        "vintage fashion",
+        "museum events"
+      ],
+      "domains": [
+        "heritage",
+        "editorial",
+        "fashion",
+        "food-premium"
+      ],
+      "tags": [
+        "ornate",
+        "historical",
+        "gilded"
+      ],
+      "image": "references/images/16-victorian.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*hBNX948eYbHpf0gN6ey4vQ.png",
+      "medium_id": "1*hBNX948eYbHpf0gN6ey4vQ.png",
+      "category": "classical-ornamental"
+    },
+    {
+      "id": 17,
+      "slug": "art-deco",
+      "name": "Art Deco",
+      "description": "Art Deco is sleek, geometric, and sophisticated, born from the glamour of the 1920s. It combines streamlined modernism with luxurious materials and symmetrical patterns. It's both nostalgic and aspirational.",
+      "core_elements": [
+        "Gold accents",
+        "sunbursts",
+        "symmetry",
+        "angular shapes",
+        "rich jewel tones",
+        "sans-serifs with flair"
+      ],
+      "mood": "Glamorous, upscale, jazzy",
+      "best_for": [
+        "luxury brands",
+        "cocktail events",
+        "retro-modern interfaces"
+      ],
+      "domains": [
+        "luxury",
+        "events",
+        "hospitality",
+        "finance-premium",
+        "fashion"
+      ],
+      "tags": [
+        "geometric",
+        "glamorous",
+        "1920s",
+        "gold"
+      ],
+      "image": "references/images/17-art-deco.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*GwFi-NcfsrbDz82gh5rq5A.png",
+      "medium_id": "1*GwFi-NcfsrbDz82gh5rq5A.png",
+      "category": "classical-ornamental"
+    },
+    {
+      "id": 18,
+      "slug": "art-nouveau",
+      "name": "Art Nouveau",
+      "description": "Art Nouveau is nature-inspired, fluid, and highly decorative. It celebrates organic forms — especially floral and botanical — and appears elegant and expressive. Common in poster design and decorative illustration.",
+      "core_elements": [
+        "Curving lines",
+        "floral motifs",
+        "hand-lettered type",
+        "earthy palettes",
+        "stained glass patterns"
+      ],
+      "mood": "Romantic, poetic, organic",
+      "best_for": [
+        "artistic brands",
+        "natural cosmetics",
+        "artisan packaging"
+      ],
+      "domains": [
+        "beauty",
+        "artisan",
+        "editorial",
+        "wellness"
+      ],
+      "tags": [
+        "organic",
+        "floral",
+        "decorative",
+        "flowing"
+      ],
+      "image": "references/images/18-art-nouveau.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*Q2WpCgvg4HeFEZC__64C0A.png",
+      "medium_id": "1*Q2WpCgvg4HeFEZC__64C0A.png",
+      "category": "classical-ornamental"
+    },
+    {
+      "id": 19,
+      "slug": "mystical-western",
+      "name": "Mystical Western",
+      "description": "A fantasy fusion of cowboy westerns and occult mysticism, this style blends desert iconography with celestial symbols. It's rugged yet spiritual — a trending aesthetic across indie brands and metaphysical themes.",
+      "core_elements": [
+        "Tarot symbols",
+        "cacti",
+        "western serif fonts",
+        "sun/moon motifs",
+        "earthy tones",
+        "leather textures"
+      ],
+      "mood": "Mystical, rugged, folklore-driven",
+      "best_for": [
+        "crystal shops",
+        "tarot apps",
+        "moody music visuals"
+      ],
+      "domains": [
+        "spirituality",
+        "music",
+        "lifestyle",
+        "entertainment"
+      ],
+      "tags": [
+        "western",
+        "mystical",
+        "desert",
+        "occult"
+      ],
+      "image": "references/images/19-mystical-western.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*lDmez9zOXqINXWB69buokQ.png",
+      "medium_id": "1*lDmez9zOXqINXWB69buokQ.png",
+      "category": "cultural-folk"
+    },
+    {
+      "id": 20,
+      "slug": "kitsch",
+      "name": "Kitsch",
+      "description": "Kitsch embraces \"bad taste\" in an ironic, humorous way. It uses exaggerated or sentimental visuals from pop culture, often leaning into over-the-top patterns and saturated palettes.",
+      "core_elements": [
+        "Clashing prints",
+        "outdated fonts",
+        "shiny plastic textures",
+        "retro advertising visuals",
+        "excess"
+      ],
+      "mood": "Campy, fun, ironic",
+      "best_for": [
+        "parody work",
+        "Gen Z fashion",
+        "nostalgic remixes"
+      ],
+      "domains": [
+        "fashion",
+        "entertainment",
+        "creative"
+      ],
+      "tags": [
+        "ironic",
+        "camp",
+        "loud",
+        "retro"
+      ],
+      "image": "references/images/20-kitsch.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*5FRf7SYTG7qzvxDL87GT5A.png",
+      "medium_id": "1*5FRf7SYTG7qzvxDL87GT5A.png",
+      "category": "retro-nostalgia"
+    },
+    {
+      "id": 21,
+      "slug": "y2k",
+      "name": "Y2K",
+      "description": "The Y2K aesthetic is inspired by late 1990s and early 2000s tech culture. It mixes cyber-futurism with millennial pop culture — think metallics, gradients, and digital gloss.",
+      "core_elements": [
+        "Chrome textures",
+        "pixel fonts",
+        "metallic finishes",
+        "iridescent gradients",
+        "matrix grids"
+      ],
+      "mood": "Futuristic, nostalgic, edgy",
+      "best_for": [
+        "fashion branding",
+        "tech revival themes",
+        "throwback interfaces"
+      ],
+      "domains": [
+        "fashion",
+        "tech",
+        "entertainment",
+        "youth"
+      ],
+      "tags": [
+        "y2k",
+        "chrome",
+        "metallic",
+        "nostalgia"
+      ],
+      "image": "references/images/21-y2k.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*nJjV1gzAE3QICYjN6pD5aw.png",
+      "medium_id": "1*nJjV1gzAE3QICYjN6pD5aw.png",
+      "category": "retro-nostalgia"
+    },
+    {
+      "id": 22,
+      "slug": "bauhaus",
+      "name": "Bauhaus",
+      "description": "Bauhaus is functional, geometric, and minimal. Rooted in the German design school of the 1920s, it favors \"form follows function\" and uses basic shapes and primary colors. It's the birth of modernist design.",
+      "core_elements": [
+        "Grid systems",
+        "sans-serif fonts",
+        "red-blue-yellow palette",
+        "circles/triangles/squares",
+        "minimal text"
+      ],
+      "mood": "Rational, structured, modern",
+      "best_for": [
+        "architecture",
+        "product design",
+        "clean brand systems"
+      ],
+      "domains": [
+        "architecture",
+        "product",
+        "education",
+        "saas",
+        "finance"
+      ],
+      "tags": [
+        "geometric",
+        "minimal",
+        "modernist",
+        "functional"
+      ],
+      "image": "references/images/22-bauhaus.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*S8Y9XzSmHa5z4s16lCv4-w.png",
+      "medium_id": "1*S8Y9XzSmHa5z4s16lCv4-w.png",
+      "category": "editorial-brand"
+    },
+    {
+      "id": 23,
+      "slug": "brutalism",
+      "name": "Brutalism",
+      "description": "Brutalism in design is raw, bold, and purposefully unrefined. Borrowed from architecture, it rejects polish for stark functionality and visual honesty. In digital, it breaks UI norms to stand out.",
+      "core_elements": [
+        "Monospaced fonts",
+        "grayscale palettes",
+        "harsh edges",
+        "solid blocks",
+        "default buttons"
+      ],
+      "mood": "Bold, disruptive, honest",
+      "best_for": [
+        "artist portfolios",
+        "experimental interfaces",
+        "counterculture brands"
+      ],
+      "domains": [
+        "creative",
+        "art",
+        "tech-experimental"
+      ],
+      "tags": [
+        "raw",
+        "bold",
+        "unrefined",
+        "stark"
+      ],
+      "image": "references/images/23-brutalism.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*qf7OAYNj7D4aOrUKZyrmnA.png",
+      "medium_id": "1*qf7OAYNj7D4aOrUKZyrmnA.png",
+      "category": "experimental"
+    },
+    {
+      "id": 24,
+      "slug": "cybercore",
+      "name": "Cybercore",
+      "description": "Cybercore is a high-tech, hyper-modern style drawing from hacker aesthetics, sci-fi, and the underground internet. It's visually complex and packed with futuristic iconography.",
+      "core_elements": [
+        "Neon lights",
+        "glitch effects",
+        "code patterns",
+        "green/black themes",
+        "tech symbology"
+      ],
+      "mood": "Futuristic, chaotic, dystopian",
+      "best_for": [
+        "tech events",
+        "hacking culture",
+        "gaming visuals"
+      ],
+      "domains": [
+        "tech",
+        "gaming",
+        "security",
+        "entertainment"
+      ],
+      "tags": [
+        "neon",
+        "glitch",
+        "hacker",
+        "sci-fi"
+      ],
+      "image": "references/images/24-cybercore.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*naW_8-_2BqaIS5GGDSMB3A.png",
+      "medium_id": "1*naW_8-_2BqaIS5GGDSMB3A.png",
+      "category": "modern-tech"
+    },
+    {
+      "id": 25,
+      "slug": "synthwave",
+      "name": "Synthwave",
+      "description": "Synthwave is a retro-futuristic style inspired by 1980s sci-fi and synth music. It romanticizes a neon-lit future from a past era. Think \"Tron\" meets \"Blade Runner\" with a pink-purple glow.",
+      "core_elements": [
+        "Grid horizons",
+        "VHS textures",
+        "neon gradients",
+        "3D chrome type",
+        "purple and cyan palettes"
+      ],
+      "mood": "Retro-futuristic, vibrant, dreamy",
+      "best_for": [
+        "music visuals",
+        "arcade interfaces",
+        "nostalgia apps"
+      ],
+      "domains": [
+        "music",
+        "gaming",
+        "entertainment",
+        "tech"
+      ],
+      "tags": [
+        "neon",
+        "80s",
+        "retro-futuristic",
+        "vhs"
+      ],
+      "image": "references/images/25-synthwave.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*Rj8SqwCD7PXlaBWYfojPPw.png",
+      "medium_id": "1*Rj8SqwCD7PXlaBWYfojPPw.png",
+      "category": "retro-nostalgia"
+    },
+    {
+      "id": 26,
+      "slug": "vaporwave",
+      "name": "Vaporwave",
+      "description": "Vaporwave is a surreal, satirical style that critiques consumerism while celebrating 80s/90s nostalgia. It mixes classical statues with glitch art, Japanese characters, and retro software interfaces to create dreamlike visuals.",
+      "core_elements": [
+        "Pastel pinks and purples",
+        "VHS glitch",
+        "Greek busts",
+        "MS Paint elements",
+        "Japanese text",
+        "lo-fi textures"
+      ],
+      "mood": "Ironic, dreamy, nostalgic",
+      "best_for": [
+        "indie music",
+        "visual art zines",
+        "anti-establishment design"
+      ],
+      "domains": [
+        "music",
+        "art",
+        "creative",
+        "entertainment"
+      ],
+      "tags": [
+        "vaporwave",
+        "pastel",
+        "glitch",
+        "ironic"
+      ],
+      "image": "references/images/26-vaporwave.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*siu7RvIYDCZK-dPGIahjEA.png",
+      "medium_id": "1*siu7RvIYDCZK-dPGIahjEA.png",
+      "category": "retro-nostalgia"
+    },
+    {
+      "id": 27,
+      "slug": "pop-art",
+      "name": "Pop Art",
+      "description": "Pop Art draws inspiration from mass media, advertising, and comic books. It's bold, colorful, and meant to grab attention. Originating in the 1950s-60s, it blurs the line between high art and popular culture.",
+      "core_elements": [
+        "Ben-Day dots",
+        "bold outlines",
+        "primary colors",
+        "comic sans or display fonts",
+        "speech bubbles"
+      ],
+      "mood": "Loud, fun, energetic",
+      "best_for": [
+        "pop culture campaigns",
+        "retail packaging",
+        "fashion visuals"
+      ],
+      "domains": [
+        "retail",
+        "fashion",
+        "entertainment",
+        "consumer"
+      ],
+      "tags": [
+        "bold",
+        "colorful",
+        "comic",
+        "loud"
+      ],
+      "image": "references/images/27-pop-art.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*kWtyTXv40D_YkGG_NDtqug.png",
+      "medium_id": "1*kWtyTXv40D_YkGG_NDtqug.png",
+      "category": "editorial-brand"
+    },
+    {
+      "id": 28,
+      "slug": "bento-box",
+      "name": "Bento Box",
+      "description": "Bento UI is a trend in interface design that presents content in neatly organized, block-like sections — like compartments in a bento box. It makes complex layouts feel digestible and modern.",
+      "core_elements": [
+        "Rounded modular blocks",
+        "subtle shadows",
+        "icons with labels",
+        "micro-animations",
+        "neutral palettes"
+      ],
+      "mood": "Organized, friendly, clean",
+      "best_for": [
+        "dashboards",
+        "portfolios",
+        "productivity tools"
+      ],
+      "domains": [
+        "saas",
+        "productivity",
+        "tech",
+        "finance",
+        "health"
+      ],
+      "tags": [
+        "modular",
+        "ui",
+        "clean",
+        "organized"
+      ],
+      "image": "references/images/28-bento-box.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*kbKkWXndZp0p1hNfey1zcQ.png",
+      "medium_id": "1*kbKkWXndZp0p1hNfey1zcQ.png",
+      "category": "digital-ui"
+    },
+    {
+      "id": 29,
+      "slug": "graffiti",
+      "name": "Graffiti",
+      "description": "Graffiti design is rebellious, raw, and rooted in street culture. It's loud and expressive, often using urban textures and hand-painted type. It conveys energy and social voice.",
+      "core_elements": [
+        "Spray paint textures",
+        "dripping letters",
+        "concrete backgrounds",
+        "neon colors",
+        "freestyle typography"
+      ],
+      "mood": "Urban, defiant, expressive",
+      "best_for": [
+        "streetwear brands",
+        "music festivals",
+        "youth-centric campaigns"
+      ],
+      "domains": [
+        "fashion",
+        "music",
+        "events",
+        "youth"
+      ],
+      "tags": [
+        "street",
+        "urban",
+        "expressive",
+        "raw"
+      ],
+      "image": "references/images/29-graffiti.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*LZCZ0juJHhhURNHKPddlrg.png",
+      "medium_id": "1*LZCZ0juJHhhURNHKPddlrg.png",
+      "category": "cultural-folk"
+    },
+    {
+      "id": 30,
+      "slug": "tenebrism",
+      "name": "Tenebrism",
+      "description": "Tenebrism is a painting technique that uses dramatic lighting and intense contrasts between light and dark. In visual design, it creates depth, drama, and emotional weight.",
+      "core_elements": [
+        "High contrast chiaroscuro",
+        "black backgrounds",
+        "spotlighting",
+        "oil textures"
+      ],
+      "mood": "Intense, emotional, moody",
+      "best_for": [
+        "gothic art",
+        "storytelling visuals",
+        "cinematic posters"
+      ],
+      "domains": [
+        "entertainment",
+        "editorial",
+        "art",
+        "luxury"
+      ],
+      "tags": [
+        "dark",
+        "dramatic",
+        "contrast",
+        "cinematic"
+      ],
+      "image": "references/images/30-tenebrism.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*KWvAy2WB2doKlF1m7wLBbQ.png",
+      "medium_id": "1*KWvAy2WB2doKlF1m7wLBbQ.png",
+      "category": "classical-ornamental"
+    },
+    {
+      "id": 31,
+      "slug": "gothic",
+      "name": "Gothic",
+      "description": "Gothic design is rooted in medieval architecture and dark romanticism. It's characterized by pointed arches, dark color palettes, and ornate lettering. It evokes mystery and spiritual depth.",
+      "core_elements": [
+        "Blackletter fonts",
+        "stained glass textures",
+        "stone motifs",
+        "deep purples and blacks"
+      ],
+      "mood": "Dark, dramatic, historic",
+      "best_for": [
+        "fantasy book covers",
+        "music posters",
+        "alternative fashion"
+      ],
+      "domains": [
+        "entertainment",
+        "fashion",
+        "music",
+        "editorial"
+      ],
+      "tags": [
+        "dark",
+        "medieval",
+        "ornate",
+        "mysterious"
+      ],
+      "image": "references/images/31-gothic.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*GO74m3-RY53ZZ8BgGzSgPg.png",
+      "medium_id": "1*GO74m3-RY53ZZ8BgGzSgPg.png",
+      "category": "classical-ornamental"
+    },
+    {
+      "id": 32,
+      "slug": "pointillism",
+      "name": "Pointillism",
+      "description": "Pointillism is a painting technique using small dots of color to form an image. In design, it brings texture, detail, and a sense of movement or grain.",
+      "core_elements": [
+        "Dot clusters",
+        "optical mixing",
+        "pastel or impressionist palettes",
+        "fade transitions"
+      ],
+      "mood": "Artistic, textured, tranquil",
+      "best_for": [
+        "fine art branding",
+        "creative editorials",
+        "educational content"
+      ],
+      "domains": [
+        "art",
+        "education",
+        "editorial",
+        "creative"
+      ],
+      "tags": [
+        "dots",
+        "textured",
+        "artistic",
+        "impressionist"
+      ],
+      "image": "references/images/32-pointillism.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*RVOqP4oRboZkcDzxbpwb2g.png",
+      "medium_id": "1*RVOqP4oRboZkcDzxbpwb2g.png",
+      "category": "experimental"
+    },
+    {
+      "id": 33,
+      "slug": "mixed-media",
+      "name": "Mixed Media",
+      "description": "Mixed Media blends multiple visual styles and techniques — photography, illustration, textures — into one cohesive piece. It adds layers and depth, often evoking experimental or tactile storytelling.",
+      "core_elements": [
+        "Cutouts",
+        "overlays",
+        "analog + digital collage",
+        "hand-drawn + photo elements",
+        "paper textures"
+      ],
+      "mood": "Eclectic, expressive, avant-garde",
+      "best_for": [
+        "magazines",
+        "experimental branding",
+        "art education"
+      ],
+      "domains": [
+        "editorial",
+        "creative",
+        "art",
+        "education"
+      ],
+      "tags": [
+        "collage",
+        "layered",
+        "experimental",
+        "tactile"
+      ],
+      "image": "references/images/33-mixed-media.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*YnsCRlK6L-pnRW56ulhDoA.png",
+      "medium_id": "1*YnsCRlK6L-pnRW56ulhDoA.png",
+      "category": "experimental"
+    },
+    {
+      "id": 34,
+      "slug": "steampunk",
+      "name": "Steampunk",
+      "description": "Steampunk fuses Victorian aesthetics with industrial-age machinery and sci-fi fantasy. It celebrates retro-futurism, with gears, brass, and corsets — all stylized in a mechanical world.",
+      "core_elements": [
+        "Copper tones",
+        "cogwheels",
+        "leather",
+        "top hats",
+        "serif type",
+        "steam and smoke motifs"
+      ],
+      "mood": "Adventurous, vintage-futuristic, imaginative",
+      "best_for": [
+        "games",
+        "books",
+        "cosplay-related visuals"
+      ],
+      "domains": [
+        "gaming",
+        "entertainment",
+        "events"
+      ],
+      "tags": [
+        "industrial",
+        "victorian",
+        "brass",
+        "retro-futuristic"
+      ],
+      "image": "references/images/34-steampunk.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*SGCmdHD416ZInzUq2QKXxw.png",
+      "medium_id": "1*SGCmdHD416ZInzUq2QKXxw.png",
+      "category": "retro-nostalgia"
+    },
+    {
+      "id": 35,
+      "slug": "kawaii",
+      "name": "Kawaii",
+      "description": "Kawaii is the Japanese culture of cuteness. It's childlike, cheerful, and full of charm. Designs often feature adorable characters with simple features, soft colors, and positive vibes.",
+      "core_elements": [
+        "Pastel colors",
+        "rounded icons",
+        "baby faces",
+        "blushing cheeks",
+        "handwritten type"
+      ],
+      "mood": "Sweet, innocent, joyful",
+      "best_for": [
+        "stationery",
+        "kids' products",
+        "whimsical branding"
+      ],
+      "domains": [
+        "kids",
+        "consumer",
+        "beauty",
+        "food"
+      ],
+      "tags": [
+        "cute",
+        "pastel",
+        "playful",
+        "japanese"
+      ],
+      "image": "references/images/35-kawaii.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*fuMP65hHlwRzPKdP9b0IuA.png",
+      "medium_id": "1*fuMP65hHlwRzPKdP9b0IuA.png",
+      "category": "cultural-folk"
+    },
+    {
+      "id": 36,
+      "slug": "coquette",
+      "name": "Coquette",
+      "description": "Coquette design is ultra-feminine and flirty with vintage undertones. It draws from early 2000s romantic aesthetics — think lace, bows, soft filters, and love letters.",
+      "core_elements": [
+        "Baby pinks",
+        "pearls",
+        "ribbon motifs",
+        "dainty serif fonts",
+        "heart shapes"
+      ],
+      "mood": "Delicate, girly, nostalgic",
+      "best_for": [
+        "beauty brands",
+        "fashion reels",
+        "romantic lifestyle blogs"
+      ],
+      "domains": [
+        "beauty",
+        "fashion",
+        "lifestyle"
+      ],
+      "tags": [
+        "feminine",
+        "romantic",
+        "pink",
+        "delicate"
+      ],
+      "image": "references/images/36-coquette.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*5eKIhEOwj9dW9Mw1dWGkJw.png",
+      "medium_id": "1*5eKIhEOwj9dW9Mw1dWGkJw.png",
+      "category": "editorial-brand"
+    },
+    {
+      "id": 37,
+      "slug": "surrealism",
+      "name": "Surrealism",
+      "description": "Surrealism breaks the boundaries of logic and realism. It thrives on dreamlike juxtapositions, abstract logic, and fantastical elements that challenge the viewer's sense of reality.",
+      "core_elements": [
+        "Collage",
+        "disjointed objects",
+        "melting forms",
+        "metaphors",
+        "unexpected scale"
+      ],
+      "mood": "Dreamy, unsettling, thought-provoking",
+      "best_for": [
+        "concept art",
+        "experimental visuals",
+        "literary design"
+      ],
+      "domains": [
+        "art",
+        "creative",
+        "editorial",
+        "entertainment"
+      ],
+      "tags": [
+        "dreamlike",
+        "abstract",
+        "experimental"
+      ],
+      "image": "references/images/37-surrealism.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*pqgyDSiJ1BX7DzIUWiyzkg.png",
+      "medium_id": "1*pqgyDSiJ1BX7DzIUWiyzkg.png",
+      "category": "experimental"
+    },
+    {
+      "id": 38,
+      "slug": "utilitarian",
+      "name": "Utilitarian",
+      "description": "Utilitarian design is function-first, clean, and direct. It prioritizes clarity over aesthetics and often has a rugged, military-industrial feel.",
+      "core_elements": [
+        "Grid layout",
+        "monospaced or industrial fonts",
+        "muted tones",
+        "absence of decoration"
+      ],
+      "mood": "Practical, minimal, efficient",
+      "best_for": [
+        "manuals",
+        "signage",
+        "utility apps",
+        "technical interfaces"
+      ],
+      "domains": [
+        "tech",
+        "industrial",
+        "productivity",
+        "finance",
+        "government"
+      ],
+      "tags": [
+        "functional",
+        "minimal",
+        "industrial",
+        "clear"
+      ],
+      "image": "references/images/38-utilitarian.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*HNjciQGEQdfkA1WP5a6iHw.png",
+      "medium_id": "1*HNjciQGEQdfkA1WP5a6iHw.png",
+      "category": "digital-ui"
+    },
+    {
+      "id": 39,
+      "slug": "mid-century",
+      "name": "Mid-Century",
+      "description": "Mid-Century design is inspired by the 1940s–60s, emphasizing form, function, and organic simplicity. It blends bold geometry with warm textures and modern optimism.",
+      "core_elements": [
+        "Clean lines",
+        "retro colors",
+        "boomerangs",
+        "mod patterns",
+        "sans-serif fonts"
+      ],
+      "mood": "Nostalgic, modernist, optimistic",
+      "best_for": [
+        "furniture branding",
+        "lifestyle blogs",
+        "editorial layouts"
+      ],
+      "domains": [
+        "lifestyle",
+        "home",
+        "editorial",
+        "hospitality"
+      ],
+      "tags": [
+        "retro",
+        "midcentury",
+        "optimistic",
+        "geometric"
+      ],
+      "image": "references/images/39-mid-century.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*e4ZxrtMLMzB_RzrlBlY3kA.png",
+      "medium_id": "1*e4ZxrtMLMzB_RzrlBlY3kA.png",
+      "category": "retro-nostalgia"
+    },
+    {
+      "id": 40,
+      "slug": "scrapbook",
+      "name": "Scrapbook",
+      "description": "Scrapbook design mimics the handmade feel of collaging memories. It's personal, layered, and nostalgic, using tape, torn edges, and handwritten notes.",
+      "core_elements": [
+        "Paper textures",
+        "washi tape",
+        "Polaroid frames",
+        "hand lettering",
+        "stickers"
+      ],
+      "mood": "Sentimental, warm, nostalgic",
+      "best_for": [
+        "journaling apps",
+        "memory branding",
+        "school projects"
+      ],
+      "domains": [
+        "lifestyle",
+        "education",
+        "consumer",
+        "weddings"
+      ],
+      "tags": [
+        "handmade",
+        "collage",
+        "nostalgic",
+        "personal"
+      ],
+      "image": "references/images/40-scrapbook.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*t0QFQdSUtYxARSJYsxXA2Q.png",
+      "medium_id": "1*t0QFQdSUtYxARSJYsxXA2Q.png",
+      "category": "cultural-folk"
+    },
+    {
+      "id": 41,
+      "slug": "neo-frutiger-aero",
+      "name": "Neo Frutiger Aero",
+      "description": "This is a Y2K revival sub-style mixing glossy UI elements, rounded sans-serifs like Frutiger, and bubble-like gradients. It's clean, futuristic, and retro at once.",
+      "core_elements": [
+        "Aqua blues",
+        "semi-transparent bubbles",
+        "gloss overlays",
+        "friendly icons",
+        "rounded UI"
+      ],
+      "mood": "Futuristic, nostalgic, clean",
+      "best_for": [
+        "tech",
+        "playful fintech",
+        "Web3 brands"
+      ],
+      "domains": [
+        "tech",
+        "finance",
+        "saas",
+        "web3"
+      ],
+      "tags": [
+        "glossy",
+        "aqua",
+        "frutiger",
+        "ui"
+      ],
+      "image": "references/images/41-neo-frutiger-aero.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*zMwb_Ko4Cm-epVrG5pCYlQ.png",
+      "medium_id": "1*zMwb_Ko4Cm-epVrG5pCYlQ.png",
+      "category": "modern-tech"
+    },
+    {
+      "id": 42,
+      "slug": "dark-magic-academia",
+      "name": "Dark Magic Academia",
+      "description": "This style blends gothic academia with mysticism — like Harry Potter meets occult. It's dark, intellectual, and full of symbolism.",
+      "core_elements": [
+        "Candles",
+        "spellbooks",
+        "antique etchings",
+        "black/gold palette",
+        "serif calligraphy"
+      ],
+      "mood": "Mysterious, scholarly, magical",
+      "best_for": [
+        "fantasy games",
+        "book clubs",
+        "witchy brands"
+      ],
+      "domains": [
+        "entertainment",
+        "education",
+        "spirituality",
+        "editorial"
+      ],
+      "tags": [
+        "gothic",
+        "academic",
+        "mystical",
+        "dark"
+      ],
+      "image": "references/images/42-dark-magic-academia.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*L6K3gpPQTOZfA5dMF0yEwQ.png",
+      "medium_id": "1*L6K3gpPQTOZfA5dMF0yEwQ.png",
+      "category": "cultural-folk"
+    },
+    {
+      "id": 43,
+      "slug": "light-academia",
+      "name": "Light Academia",
+      "description": "Light Academia is soft, poetic, and classical. It's like walking through a European library in summer. It romanticizes knowledge, literature, and aesthetics.",
+      "core_elements": [
+        "Creamy neutrals",
+        "serif fonts",
+        "books",
+        "sunlight",
+        "linen textures"
+      ],
+      "mood": "Scholarly, calm, refined",
+      "best_for": [
+        "journals",
+        "study apps",
+        "aesthetic fashion"
+      ],
+      "domains": [
+        "education",
+        "lifestyle",
+        "editorial",
+        "fashion"
+      ],
+      "tags": [
+        "academic",
+        "soft",
+        "literary",
+        "refined"
+      ],
+      "image": "references/images/43-light-academia.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*jNHM6js6YXamgCIXiGudCA.png",
+      "medium_id": "1*jNHM6js6YXamgCIXiGudCA.png",
+      "category": "editorial-brand"
+    },
+    {
+      "id": 44,
+      "slug": "wabi-sabi",
+      "name": "Wabi Sabi",
+      "description": "Wabi Sabi is a Japanese philosophy of embracing imperfection and impermanence. It values natural textures, asymmetry, and subtle beauty.",
+      "core_elements": [
+        "Earthy tones",
+        "rough pottery textures",
+        "natural light",
+        "organic forms",
+        "minimal sans-serif"
+      ],
+      "mood": "Humble, calm, contemplative",
+      "best_for": [
+        "wellness brands",
+        "tea packaging",
+        "mindful interfaces"
+      ],
+      "domains": [
+        "wellness",
+        "health",
+        "lifestyle",
+        "food"
+      ],
+      "tags": [
+        "imperfect",
+        "natural",
+        "calm",
+        "japanese"
+      ],
+      "image": "references/images/44-wabi-sabi.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*5jift7Opn3NWJ56KI176bw.png",
+      "medium_id": "1*5jift7Opn3NWJ56KI176bw.png",
+      "category": "nature-wellness"
+    },
+    {
+      "id": 45,
+      "slug": "south-west-wild-west",
+      "name": "South West / Wild West",
+      "description": "This style captures American desert landscapes, cowboy culture, and Native American influences. It's warm, rugged, and rooted in heritage.",
+      "core_elements": [
+        "Terracotta",
+        "cacti",
+        "denim textures",
+        "cowboy boots",
+        "serif western fonts"
+      ],
+      "mood": "Rugged, adventurous, nostalgic",
+      "best_for": [
+        "ranch brands",
+        "outdoor gear",
+        "festival posters"
+      ],
+      "domains": [
+        "outdoor",
+        "travel",
+        "events",
+        "lifestyle"
+      ],
+      "tags": [
+        "western",
+        "desert",
+        "rugged",
+        "heritage"
+      ],
+      "image": "references/images/45-south-west-wild-west.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*BMyN7Ev6v8q4Xyn8p_kmWQ.png",
+      "medium_id": "1*BMyN7Ev6v8q4Xyn8p_kmWQ.png",
+      "category": "cultural-folk"
+    },
+    {
+      "id": 46,
+      "slug": "nautical",
+      "name": "Nautical",
+      "description": "Nautical design is inspired by sea life, ships, and coastal living. It's fresh and orderly, with classic maritime elements and a palette drawn from ocean and sand.",
+      "core_elements": [
+        "Navy and white",
+        "anchors",
+        "ropes",
+        "stripes",
+        "brass",
+        "serif or stencil fonts"
+      ],
+      "mood": "Fresh, structured, maritime",
+      "best_for": [
+        "seafood brands",
+        "beach resorts",
+        "summer campaigns"
+      ],
+      "domains": [
+        "hospitality",
+        "food",
+        "travel",
+        "lifestyle"
+      ],
+      "tags": [
+        "maritime",
+        "navy",
+        "coastal",
+        "fresh"
+      ],
+      "image": "references/images/46-nautical.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*Gh5cuIGOTQTfPtfSqvtedg.png",
+      "medium_id": "1*Gh5cuIGOTQTfPtfSqvtedg.png",
+      "category": "cultural-folk"
+    },
+    {
+      "id": 47,
+      "slug": "rebus",
+      "name": "Rebus",
+      "description": "Rebus design communicates through symbols or images representing sounds or words. It's clever and interactive, often used for puzzles or branding.",
+      "core_elements": [
+        "Pictograms",
+        "visual puns",
+        "image-type hybrids",
+        "clean layouts"
+      ],
+      "mood": "Witty, playful, intellectual",
+      "best_for": [
+        "educational design",
+        "puzzles",
+        "brand storytelling"
+      ],
+      "domains": [
+        "education",
+        "creative",
+        "branding"
+      ],
+      "tags": [
+        "symbolic",
+        "witty",
+        "pictogram",
+        "clever"
+      ],
+      "image": "references/images/47-rebus.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*Ar__xwhpZR9cabxsHQgb7Q.png",
+      "medium_id": "1*Ar__xwhpZR9cabxsHQgb7Q.png",
+      "category": "editorial-brand"
+    },
+    {
+      "id": 48,
+      "slug": "glassmorphism",
+      "name": "Glassmorphism",
+      "description": "Glassmorphism gives UI elements a frosted glass look — transparent with blur and depth. It's soft, futuristic, and layered.",
+      "core_elements": [
+        "Frosted backgrounds",
+        "blur effects",
+        "semi-transparency",
+        "soft shadows",
+        "neon tints"
+      ],
+      "mood": "Futuristic, elegant, sleek",
+      "best_for": [
+        "apps",
+        "OS UI",
+        "product landing pages"
+      ],
+      "domains": [
+        "saas",
+        "tech",
+        "finance",
+        "health",
+        "productivity"
+      ],
+      "tags": [
+        "frosted",
+        "blur",
+        "transparent",
+        "ui"
+      ],
+      "image": "references/images/48-glassmorphism.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*yLvPd28mq2bTq551wEzvdQ.png",
+      "medium_id": "1*yLvPd28mq2bTq551wEzvdQ.png",
+      "category": "digital-ui"
+    },
+    {
+      "id": 49,
+      "slug": "modular-typography",
+      "name": "Modular Typography",
+      "description": "This style breaks type into grids or building blocks. It allows flexible systems and unique visual rhythm, often experimental in nature.",
+      "core_elements": [
+        "Geometric letterforms",
+        "typographic grids",
+        "uniform spacing",
+        "variable layouts"
+      ],
+      "mood": "Structural, modern, playful",
+      "best_for": [
+        "posters",
+        "branding systems",
+        "experimental typography"
+      ],
+      "domains": [
+        "creative",
+        "branding",
+        "editorial",
+        "tech"
+      ],
+      "tags": [
+        "typography",
+        "grid",
+        "modular",
+        "experimental"
+      ],
+      "image": "references/images/49-modular-typography.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*e8QZt5jnLuRh6EvOy2bBLA.png",
+      "medium_id": "1*e8QZt5jnLuRh6EvOy2bBLA.png",
+      "category": "editorial-brand"
+    },
+    {
+      "id": 50,
+      "slug": "neo-brutalism",
+      "name": "Neo-Brutalism",
+      "description": "A cleaner, more structured evolution of classic Brutalism. It retains raw honesty but adds better UI practices — useful in digital products that want to be bold yet functional.",
+      "core_elements": [
+        "Bold colors",
+        "large type",
+        "stark layouts",
+        "minimal UI components",
+        "purposeful asymmetry"
+      ],
+      "mood": "Confident, bold, raw-yet-usable",
+      "best_for": [
+        "design portfolios",
+        "creative agency sites",
+        "digital magazines"
+      ],
+      "domains": [
+        "creative",
+        "saas",
+        "tech",
+        "editorial"
+      ],
+      "tags": [
+        "bold",
+        "raw",
+        "structured",
+        "ui"
+      ],
+      "image": "references/images/50-neo-brutalism.jpg",
+      "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*dXI6DY9uQYnYrYah1goQZQ.png",
+      "medium_id": "1*dXI6DY9uQYnYrYah1goQZQ.png",
+      "category": "digital-ui"
+    },
+    {
+      "id": 51,
+      "slug": "madhubani",
+      "name": "Madhubani / Mithila",
+      "category": "indian-heritage",
+      "description": "Madhubani (Mithila) painting from Bihar fills every surface with mythic scenes, peacock motifs, and geometric borders. Double-line outlines and a no-gap compositional rule create dense, vibrant narrative fields used today in packaging, fashion, and cultural branding.",
+      "core_elements": [
+        "Double-line outlines",
+        "filled negative space",
+        "peacocks and lotus",
+        "bright flat colors",
+        "fish/sun/tree of life motifs",
+        "border frames"
+      ],
+      "mood": "Festive, narrative, sacred-everyday",
+      "best_for": [
+        "cultural brands",
+        "festival campaigns",
+        "textile packaging",
+        "wedding stationery"
+      ],
+      "domains": [
+        "india",
+        "culture",
+        "fashion",
+        "weddings",
+        "food",
+        "artisan"
+      ],
+      "tags": [
+        "folk",
+        "bihar",
+        "mythic",
+        "dense",
+        "vibrant"
+      ],
+      "image": "references/images/51-madhubani.jpg",
+      "image_source": "generated-reference-card",
+      "medium_id": null
+    },
+    {
+      "id": 52,
+      "slug": "warli",
+      "name": "Warli",
+      "category": "indian-heritage",
+      "description": "Warli is a Maharashtra tribal style built from circles, triangles, and stick figures on earthy grounds. White rice-paste linework on ochre/mud backgrounds depicts harvest, dance, and community — geometric storytelling with radical simplicity.",
+      "core_elements": [
+        "White line on ochre",
+        "stick figures",
+        "circle-triangle vocabulary",
+        "ritual scenes",
+        "minimal palette",
+        "mud-wall texture"
+      ],
+      "mood": "Communal, humble, rhythmic",
+      "best_for": [
+        "organic brands",
+        "NGO storytelling",
+        "infographics",
+        "eco packaging"
+      ],
+      "domains": [
+        "india",
+        "culture",
+        "wellness",
+        "food",
+        "education",
+        "nonprofit"
+      ],
+      "tags": [
+        "tribal",
+        "geometric",
+        "minimal",
+        "maharashtra"
+      ],
+      "image": "references/images/52-warli.jpg",
+      "image_source": "generated-reference-card",
+      "medium_id": null
+    },
+    {
+      "id": 53,
+      "slug": "gond",
+      "name": "Gond",
+      "category": "indian-heritage",
+      "description": "Gond art from central India animates nature spirits with signature dots, dashes, and hatching. Bright contemporary colors meet mythic animals and trees, creating pulsing patterned fields that feel both folk and modern.",
+      "core_elements": [
+        "Dot-dash signatures",
+        "mythic animals",
+        "tree of life",
+        "vibrant color fields",
+        "patterned fills",
+        "nature spirits"
+      ],
+      "mood": "Alive, mythic, patterned",
+      "best_for": [
+        "children's books",
+        "craft beer",
+        "cultural apps",
+        "illustration systems"
+      ],
+      "domains": [
+        "india",
+        "culture",
+        "entertainment",
+        "food",
+        "kids"
+      ],
+      "tags": [
+        "tribal",
+        "pattern",
+        "madhya-pradesh",
+        "dots"
+      ],
+      "image": "references/images/53-gond.jpg",
+      "image_source": "generated-reference-card",
+      "medium_id": null
+    },
+    {
+      "id": 54,
+      "slug": "kalamkari",
+      "name": "Kalamkari",
+      "category": "indian-heritage",
+      "description": "Kalamkari ('pen work') from Andhra Pradesh uses hand-drawn and block-printed narratives in indigo, madder red, and mustard. Flowing vines, peacocks, and epic scenes give textile-ready ornament with Persian-Indian lineage.",
+      "core_elements": [
+        "Indigo and madder",
+        "pen-drawn vines",
+        "peacock motifs",
+        "mythic scrolls",
+        "parchment grounds",
+        "organic linework"
+      ],
+      "mood": "Artisanal, storied, earthy-elegant",
+      "best_for": [
+        "textile brands",
+        "ayurveda",
+        "heritage hospitality",
+        "artisan packaging"
+      ],
+      "domains": [
+        "india",
+        "fashion",
+        "wellness",
+        "hospitality",
+        "beauty"
+      ],
+      "tags": [
+        "textile",
+        "andhra",
+        "indigo",
+        "hand-drawn"
+      ],
+      "image": "references/images/54-kalamkari.jpg",
+      "image_source": "generated-design-reference",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "generated-reference",
+        "note": "Photorealistic style reference created for catalog"
+      }
+    },
+    {
+      "id": 55,
+      "slug": "pattachitra",
+      "name": "Pattachitra",
+      "category": "indian-heritage",
+      "description": "Odisha's Pattachitra paints epic and Jagannath themes with bold outlines, flat jewel colors, and ornate borders on cloth or palm leaf. Strong silhouette storytelling and decorative frames define the style.",
+      "core_elements": [
+        "Bold black outlines",
+        "red-yellow-white-black palette",
+        "decorative borders",
+        "Jagannath motifs",
+        "cloth texture",
+        "flat fills"
+      ],
+      "mood": "Devotional, bold, decorative",
+      "best_for": [
+        "temple tourism",
+        "festival posters",
+        "cultural merchandise",
+        "story apps"
+      ],
+      "domains": [
+        "india",
+        "culture",
+        "travel",
+        "entertainment",
+        "religion"
+      ],
+      "tags": [
+        "odisha",
+        "devotional",
+        "bordered",
+        "flat"
+      ],
+      "image": "references/images/55-pattachitra.jpg",
+      "image_source": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=1400&q=80"
+      }
+    },
+    {
+      "id": 56,
+      "slug": "pichwai",
+      "name": "Pichwai",
+      "category": "indian-heritage",
+      "description": "Pichwai paintings from Nathdwara depict Krishna's pastoral world — cows, lotuses, monsoon skies — in lush, jewel-toned temple hangings. Intricate, serene, and richly symbolic.",
+      "core_elements": [
+        "Krishna and cows",
+        "lotus ponds",
+        "monsoon clouds",
+        "gold accents",
+        "deep blues and greens",
+        "fine floral detail"
+      ],
+      "mood": "Devotional, lush, serene",
+      "best_for": [
+        "luxury Indian hospitality",
+        "spiritual brands",
+        "fine textile",
+        "heritage interiors"
+      ],
+      "domains": [
+        "india",
+        "hospitality",
+        "spirituality",
+        "luxury",
+        "home"
+      ],
+      "tags": [
+        "rajasthan",
+        "krishna",
+        "ornate",
+        "jewel-tone"
+      ],
+      "image": "references/images/56-pichwai.jpg",
+      "image_source": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA5L21ldDY1NTc2LWltYWdlLmpwZw.jpg",
+      "medium_id": null,
+      "image_credit": {
+        "title": "Pichhwai Festival Cows, India, Deccan",
+        "provider": "rawpixel",
+        "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA5L21ldDY1NTc2LWltYWdlLmpwZw.jpg",
+        "foreign": "https://www.rawpixel.com/image/9086670/pichhwai-for-the-festival-cows-india-deccan-aurangabad"
+      }
+    },
+    {
+      "id": 57,
+      "slug": "mughal-miniature",
+      "name": "Mughal Miniature",
+      "category": "indian-heritage",
+      "description": "Mughal miniature blends Persian precision with Indian narrative: fine brushwork, jewel pigments, gold illumination, garden courts, and royal portraiture at intimate scale.",
+      "core_elements": [
+        "Fine brush detail",
+        "gold illumination",
+        "garden architecture",
+        "jewel pigments",
+        "profile portraits",
+        "ornate margins"
+      ],
+      "mood": "Regal, intricate, courtly",
+      "best_for": [
+        "luxury packaging",
+        "museum digital",
+        "premium editorial",
+        "heritage hotels"
+      ],
+      "domains": [
+        "india",
+        "luxury",
+        "heritage",
+        "editorial",
+        "hospitality"
+      ],
+      "tags": [
+        "miniature",
+        "persian-indian",
+        "gold",
+        "courtly"
+      ],
+      "image": "references/images/57-mughal-miniature.jpg",
+      "image_source": "generated-reference-card",
+      "medium_id": null
+    },
+    {
+      "id": 58,
+      "slug": "tanjore",
+      "name": "Tanjore / Thanjavur",
+      "category": "indian-heritage",
+      "description": "Tanjore painting frames deities with gold leaf, semi-precious stone relief, and rich reds on wooden panels. Opulent South Indian sacred iconography with embossed gold.",
+      "core_elements": [
+        "Gold leaf relief",
+        "gemstone accents",
+        "deity icons",
+        "deep red grounds",
+        "arched frames",
+        "embossed borders"
+      ],
+      "mood": "Sacred, opulent, iconic",
+      "best_for": [
+        "temple brands",
+        "festival luxury",
+        "jewelry packaging",
+        "cultural gifting"
+      ],
+      "domains": [
+        "india",
+        "luxury",
+        "religion",
+        "jewelry",
+        "culture"
+      ],
+      "tags": [
+        "tamil",
+        "gold-leaf",
+        "sacred",
+        "embossed"
+      ],
+      "image": "references/images/58-tanjore.jpg",
+      "image_source": "https://live.staticflickr.com/1796/43993062231_1ae8ec2c68_b.jpg",
+      "medium_id": null,
+      "image_credit": {
+        "title": "Thanjavur painting",
+        "provider": "flickr",
+        "url": "https://live.staticflickr.com/1796/43993062231_1ae8ec2c68_b.jpg",
+        "foreign": "https://www.flickr.com/photos/81073027@N00/43993062231"
+      }
+    },
+    {
+      "id": 59,
+      "slug": "rangoli-kolam",
+      "name": "Rangoli / Kolam",
+      "category": "indian-heritage",
+      "description": "Rangoli and Kolam are threshold art systems — rice-flour dots and geometric loops, floral powder mandalas — ephemeral sacred geometry for entrances and festivals.",
+      "core_elements": [
+        "Dot grids",
+        "interlocking loops",
+        "radial symmetry",
+        "powder pigments",
+        "floral centers",
+        "threshold framing"
+      ],
+      "mood": "Auspicious, geometric, celebratory",
+      "best_for": [
+        "festival UX",
+        "onboarding rituals",
+        "cultural campaigns",
+        "event branding"
+      ],
+      "domains": [
+        "india",
+        "events",
+        "culture",
+        "consumer",
+        "weddings"
+      ],
+      "tags": [
+        "mandala",
+        "geometric",
+        "festival",
+        "ephemeral"
+      ],
+      "image": "references/images/59-rangoli-kolam.jpg",
+      "image_source": "https://live.staticflickr.com/54/145176457_1a8ef6d0c5_b.jpg",
+      "medium_id": null,
+      "image_credit": {
+        "title": "Rangoli for Festival",
+        "provider": "flickr",
+        "url": "https://live.staticflickr.com/54/145176457_1a8ef6d0c5_b.jpg",
+        "foreign": "https://www.flickr.com/photos/50863590@N00/145176457"
+      }
+    },
+    {
+      "id": 60,
+      "slug": "block-print",
+      "name": "Indian Block Print",
+      "category": "indian-heritage",
+      "description": "Rajasthani and Gujarati block printing (Bagru, Sanganeri, Ajrakh) layers carved wooden stamps into repeating florals and geometrics with indigo, madder, and soft grounds.",
+      "core_elements": [
+        "Repeat florals",
+        "hand-stamp texture",
+        "indigo/madder",
+        "slight registration offset",
+        "cotton grounds",
+        "geometric borders"
+      ],
+      "mood": "Crafted, calm, textile-rich",
+      "best_for": [
+        "apparel brands",
+        "home textiles",
+        "D2C packaging",
+        "lifestyle apps"
+      ],
+      "domains": [
+        "india",
+        "fashion",
+        "home",
+        "lifestyle",
+        "artisan"
+      ],
+      "tags": [
+        "rajasthan",
+        "textile",
+        "repeat",
+        "indigo"
+      ],
+      "image": "references/images/60-block-print.jpg",
+      "image_source": "generated-reference-card",
+      "medium_id": null
+    },
+    {
+      "id": 61,
+      "slug": "kerala-mural",
+      "name": "Kerala Mural",
+      "category": "indian-heritage",
+      "description": "Kerala murals use a fixed classical palette (ochre, red, green, yellow, white, black) with bold outlines and divine figures on temple walls — monumental, spiritual, graphic.",
+      "core_elements": [
+        "Classical five-color system",
+        "bold outlines",
+        "divine figures",
+        "temple wall scale",
+        "ochre grounds",
+        "stylized anatomy"
+      ],
+      "mood": "Sacred, monumental, graphic",
+      "best_for": [
+        "heritage tourism",
+        "spiritual apps",
+        "cultural exhibitions",
+        "South Indian brands"
+      ],
+      "domains": [
+        "india",
+        "travel",
+        "spirituality",
+        "culture",
+        "education"
+      ],
+      "tags": [
+        "kerala",
+        "mural",
+        "classical",
+        "spiritual"
+      ],
+      "image": "references/images/61-kerala-mural.jpg",
+      "image_source": "generated-reference-card",
+      "medium_id": null
+    },
+    {
+      "id": 62,
+      "slug": "phad",
+      "name": "Phad",
+      "category": "indian-heritage",
+      "description": "Phad is a Rajasthani scroll-painting tradition: horizontal epics of folk heroes in reds, yellows, and oranges, densely packed scenes for oral storytelling performances.",
+      "core_elements": [
+        "Horizontal scroll composition",
+        "heroic narrative panels",
+        "red-yellow-orange",
+        "dense figure fields",
+        "cloth ground",
+        "performance storytelling"
+      ],
+      "mood": "Epic, mobile, folkloric",
+      "best_for": [
+        "storytelling apps",
+        "festival media",
+        "travel brands",
+        "comic-cultural hybrids"
+      ],
+      "domains": [
+        "india",
+        "entertainment",
+        "travel",
+        "education",
+        "culture"
+      ],
+      "tags": [
+        "rajasthan",
+        "scroll",
+        "narrative",
+        "folk"
+      ],
+      "image": "references/images/62-phad.jpg",
+      "image_source": "generated-design-reference",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "generated-reference",
+        "note": "Photorealistic style reference created for catalog"
+      }
+    },
+    {
+      "id": 63,
+      "slug": "kalighat",
+      "name": "Kalighat",
+      "category": "indian-heritage",
+      "description": "Kalighat painting from colonial Calcutta uses swift brushwork, earthy Indian pigments, and bold simplified figures — mythic and satirical scenes with graphic punch.",
+      "core_elements": [
+        "Swift brush contours",
+        "indigo ochre red",
+        "simplified figures",
+        "satirical urban scenes",
+        "paper ground",
+        "strong silhouettes"
+      ],
+      "mood": "Graphic, witty, urban-folk",
+      "best_for": [
+        "editorial illustration",
+        "cultural posters",
+        "satire campaigns",
+        "museum shops"
+      ],
+      "domains": [
+        "india",
+        "editorial",
+        "culture",
+        "art",
+        "entertainment"
+      ],
+      "tags": [
+        "bengal",
+        "patua",
+        "graphic",
+        "satirical"
+      ],
+      "image": "references/images/63-kalighat.jpg",
+      "image_source": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1400&q=80"
+      }
+    },
+    {
+      "id": 64,
+      "slug": "indo-saracenic",
+      "name": "Indo-Saracenic",
+      "category": "indian-heritage",
+      "description": "Indo-Saracenic architecture-design mixes Mughal domes, Hindu ornament, and Victorian structure — cusped arches, jali screens, chhatris, and sandstone reds with cream.",
+      "core_elements": [
+        "Cusped arches",
+        "jali lattice",
+        "domes and chhatris",
+        "sandstone reds",
+        "Victorian-Mughal hybrid",
+        "ornate skylines"
+      ],
+      "mood": "Imperial-hybrid, grand, civic",
+      "best_for": [
+        "heritage hotels",
+        "civic brands",
+        "museum UI",
+        "architecture portfolios"
+      ],
+      "domains": [
+        "india",
+        "hospitality",
+        "heritage",
+        "architecture",
+        "government"
+      ],
+      "tags": [
+        "architecture",
+        "colonial-hybrid",
+        "jali",
+        "grand"
+      ],
+      "image": "references/images/64-indo-saracenic.jpg",
+      "image_source": "https://live.staticflickr.com/5194/8410886529_fd9ae52206_b.jpg",
+      "medium_id": null,
+      "image_credit": {
+        "title": "Mysore Palace, Mysore(Karnataka) India",
+        "provider": "flickr",
+        "url": "https://live.staticflickr.com/5194/8410886529_fd9ae52206_b.jpg",
+        "foreign": "https://www.flickr.com/photos/31341155@N07/8410886529"
+      }
+    },
+    {
+      "id": 65,
+      "slug": "contemporary-desi",
+      "name": "Contemporary Desi",
+      "category": "indian-heritage",
+      "description": "Contemporary Desi is a modern Indian visual language: bold vernacular typography, festival color, street energy, and craft motifs remixed into clean digital systems — India-forward without pastiche.",
+      "core_elements": [
+        "Vernacular display type",
+        "festival brights",
+        "craft motif accents",
+        "clean UI grids",
+        "Hindi/English bilingual layout",
+        "street-texture overlays"
+      ],
+      "mood": "Confident, colorful, now-Indian",
+      "best_for": [
+        "Indian startups",
+        "fintech for Bharat",
+        "D2C brands",
+        "festival commerce"
+      ],
+      "domains": [
+        "india",
+        "saas",
+        "finance",
+        "consumer",
+        "retail",
+        "tech"
+      ],
+      "tags": [
+        "modern-indian",
+        "vernacular",
+        "bilingual",
+        "bold"
+      ],
+      "image": "references/images/65-contemporary-desi.jpg",
+      "image_source": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 66,
+      "slug": "banarasi-textile",
+      "name": "Banarasi Textile Luxury",
+      "category": "indian-heritage",
+      "description": "Banarasi luxury draws from brocade weaving: gold zari on deep silk grounds, floral jaals, and ceremonial opulence — textile richness translated to brand and UI accents.",
+      "core_elements": [
+        "Gold zari patterns",
+        "deep silk jewel tones",
+        "floral jaal nets",
+        "ceremonial framing",
+        "sheen textures",
+        "heirloom density"
+      ],
+      "mood": "Bridal, heirloom, sumptuous",
+      "best_for": [
+        "wedding platforms",
+        "jewelry",
+        "luxury fashion",
+        "festive e-comm"
+      ],
+      "domains": [
+        "india",
+        "luxury",
+        "fashion",
+        "weddings",
+        "jewelry"
+      ],
+      "tags": [
+        "varanasi",
+        "brocade",
+        "gold",
+        "silk"
+      ],
+      "image": "references/images/66-banarasi-textile.jpg",
+      "image_source": "generated-reference-card",
+      "medium_id": null
+    },
+    {
+      "id": 67,
+      "slug": "ajrakh",
+      "name": "Ajrakh",
+      "category": "indian-heritage",
+      "description": "Ajrakh block printing from Kutch/Sindh uses indigo, madder, and geometric star/rosette grids with resist-dye complexity — mathematical ornament with desert craft soul.",
+      "core_elements": [
+        "Indigo-madder geometry",
+        "star and rosette grids",
+        "resist-dye depth",
+        "double-sided feel",
+        "desert craft texture",
+        "symmetric repeats"
+      ],
+      "mood": "Meditative, geometric, craft-deep",
+      "best_for": [
+        "sustainable fashion",
+        "mindful lifestyle",
+        "craft museums",
+        "textile D2C"
+      ],
+      "domains": [
+        "india",
+        "fashion",
+        "lifestyle",
+        "artisan",
+        "wellness"
+      ],
+      "tags": [
+        "kutch",
+        "indigo",
+        "geometry",
+        "resist-dye"
+      ],
+      "image": "references/images/67-ajrakh.jpg",
+      "image_source": "generated-reference-card",
+      "medium_id": null
+    },
+    {
+      "id": 68,
+      "slug": "dravidian-temple",
+      "name": "Dravidian Temple",
+      "category": "indian-heritage",
+      "description": "Inspired by South Indian temple architecture: gopuram silhouettes, stone carving density, hierarchical vertical composition, and warm granite/terracotta palettes.",
+      "core_elements": [
+        "Gopuram towers",
+        "carved density",
+        "vertical hierarchy",
+        "granite terracotta",
+        "sculptural niches",
+        "sacred geometry"
+      ],
+      "mood": "Monumental, spiritual, sculptural",
+      "best_for": [
+        "pilgrimage tourism",
+        "cultural festivals",
+        "heritage games",
+        "architecture brands"
+      ],
+      "domains": [
+        "india",
+        "travel",
+        "religion",
+        "culture",
+        "entertainment"
+      ],
+      "tags": [
+        "south-india",
+        "architecture",
+        "gopuram",
+        "stone"
+      ],
+      "image": "references/images/68-dravidian-temple.jpg",
+      "image_source": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 69,
+      "slug": "neumorphism",
+      "name": "Neumorphism / Soft UI",
+      "category": "modern-tech",
+      "description": "Neumorphism extrudes soft UI from a monochrome surface using dual light/dark shadows. Tactile, quiet, and plastic-soft — best as accents, not full interfaces, for accessibility.",
+      "core_elements": [
+        "Dual soft shadows",
+        "monochrome bases",
+        "low contrast emboss",
+        "pill controls",
+        "subtle inset presses",
+        "matte plastic feel"
+      ],
+      "mood": "Soft, tactile, quiet-tech",
+      "best_for": [
+        "wellness gadgets",
+        "minimal dashboards",
+        "onboarding widgets",
+        "concept UI"
+      ],
+      "domains": [
+        "saas",
+        "health",
+        "wellness",
+        "tech",
+        "productivity"
+      ],
+      "tags": [
+        "soft-ui",
+        "shadow",
+        "tactile",
+        "minimal"
+      ],
+      "image": "references/images/69-neumorphism.jpg",
+      "image_source": "generated-design-reference",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "generated-reference",
+        "note": "Photorealistic style reference created for catalog"
+      }
+    },
+    {
+      "id": 70,
+      "slug": "claymorphism",
+      "name": "Claymorphism",
+      "category": "modern-tech",
+      "description": "Claymorphism makes UI feel sculpted from soft clay: chunky radii, inner shadows, pastel 3D forms, and friendly volume. Playful physicality for consumer and kids' products.",
+      "core_elements": [
+        "Chunky rounded forms",
+        "inner + outer shadows",
+        "pastel 3D volumes",
+        "soft clay texture",
+        "playful icons",
+        "warm lighting"
+      ],
+      "mood": "Friendly, tactile, toy-like",
+      "best_for": [
+        "consumer apps",
+        "kids products",
+        "fintech for youth",
+        "onboarding"
+      ],
+      "domains": [
+        "consumer",
+        "kids",
+        "finance",
+        "saas",
+        "education"
+      ],
+      "tags": [
+        "3d",
+        "pastel",
+        "playful",
+        "tactile"
+      ],
+      "image": "references/images/70-claymorphism.jpg",
+      "image_source": "generated-design-reference",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "generated-reference",
+        "note": "Photorealistic style reference created for catalog"
+      }
+    },
+    {
+      "id": 71,
+      "slug": "liquid-glass",
+      "name": "Liquid Glass",
+      "category": "modern-tech",
+      "description": "Liquid Glass is glassmorphism refined: refractive edges, chromatic borders, variable opacity, and true depth over colorful or dark backdrops — premium OS-grade translucency.",
+      "core_elements": [
+        "Refractive blur",
+        "chromatic 1px borders",
+        "layered translucency",
+        "specular highlights",
+        "depth stacking",
+        "vibrant underlays"
+      ],
+      "mood": "Premium, fluid, OS-native",
+      "best_for": [
+        "SaaS landing pages",
+        "mobile OS UI",
+        "AI product shells",
+        "premium dashboards"
+      ],
+      "domains": [
+        "saas",
+        "tech",
+        "finance",
+        "ai",
+        "productivity"
+      ],
+      "tags": [
+        "glass",
+        "refraction",
+        "premium",
+        "blur"
+      ],
+      "image": "references/images/71-liquid-glass.jpg",
+      "image_source": "https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 72,
+      "slug": "spatial-ui",
+      "name": "Spatial UI",
+      "category": "modern-tech",
+      "description": "Spatial UI treats interface as objects in volume — depth planes, parallax panels, physics-aware motion, and ambient occlusion inspired by spatial computing (VisionOS-era).",
+      "core_elements": [
+        "Depth planes",
+        "floating panels",
+        "parallax layers",
+        "soft AO shadows",
+        "physics motion",
+        "immersive canvases"
+      ],
+      "mood": "Immersive, calm-tech, dimensional",
+      "best_for": [
+        "XR/web3D demos",
+        "next-gen SaaS",
+        "media players",
+        "spatial portfolios"
+      ],
+      "domains": [
+        "tech",
+        "saas",
+        "entertainment",
+        "ai",
+        "productivity"
+      ],
+      "tags": [
+        "spatial",
+        "3d",
+        "xr",
+        "depth"
+      ],
+      "image": "references/images/72-spatial-ui.jpg",
+      "image_source": "generated-design-reference",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "generated-reference",
+        "note": "Photorealistic style reference created for catalog"
+      }
+    },
+    {
+      "id": 73,
+      "slug": "material-you",
+      "name": "Material You",
+      "category": "modern-tech",
+      "description": "Material You (Material 3) personalizes color from wallpaper into tonal palettes, large shapes, expressive type, and adaptive components — Google's living design system language.",
+      "core_elements": [
+        "Dynamic color tonalities",
+        "large shape language",
+        "expressive type roles",
+        "adaptive components",
+        "tonal surfaces",
+        "accessible contrast"
+      ],
+      "mood": "Personal, friendly, systematic",
+      "best_for": [
+        "Android apps",
+        "consumer Google-like products",
+        "accessible SaaS"
+      ],
+      "domains": [
+        "tech",
+        "saas",
+        "consumer",
+        "mobile",
+        "productivity"
+      ],
+      "tags": [
+        "material",
+        "dynamic-color",
+        "android",
+        "system"
+      ],
+      "image": "references/images/73-material-you.jpg",
+      "image_source": "generated-design-reference",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "generated-reference",
+        "note": "Photorealistic style reference created for catalog"
+      }
+    },
+    {
+      "id": 74,
+      "slug": "fluent-design",
+      "name": "Fluent Design",
+      "category": "modern-tech",
+      "description": "Microsoft Fluent blends acrylic materials, reveal highlights, depth, and motion into productive Windows-native UI — clarity with subtle light responses.",
+      "core_elements": [
+        "Acrylic blur panels",
+        "reveal highlights",
+        "mica surfaces",
+        "dense productivity layouts",
+        "subtle motion",
+        "system iconography"
+      ],
+      "mood": "Productive, luminous, enterprise-modern",
+      "best_for": [
+        "desktop apps",
+        "enterprise SaaS",
+        "Windows-first products"
+      ],
+      "domains": [
+        "tech",
+        "saas",
+        "productivity",
+        "enterprise",
+        "finance"
+      ],
+      "tags": [
+        "microsoft",
+        "acrylic",
+        "enterprise",
+        "desktop"
+      ],
+      "image": "references/images/74-fluent-design.jpg",
+      "image_source": "generated-design-reference",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "generated-reference",
+        "note": "Photorealistic style reference created for catalog"
+      }
+    },
+    {
+      "id": 75,
+      "slug": "soft-brutalism",
+      "name": "Soft Brutalism",
+      "category": "modern-tech",
+      "description": "Soft Brutalism keeps raw honesty of brutalism but adds friendlier type, intentional color blocks, and usable spacing — bold without hostile.",
+      "core_elements": [
+        "Hard borders softened",
+        "bold type blocks",
+        "flat color slabs",
+        "visible structure",
+        "usable spacing",
+        "asymmetric grids"
+      ],
+      "mood": "Confident, honest, approachable-bold",
+      "best_for": [
+        "startup sites",
+        "design tools",
+        "creator platforms",
+        "agency sites"
+      ],
+      "domains": [
+        "saas",
+        "creative",
+        "tech",
+        "editorial"
+      ],
+      "tags": [
+        "brutal",
+        "bold",
+        "structured",
+        "usable"
+      ],
+      "image": "references/images/75-soft-brutalism.jpg",
+      "image_source": "generated-design-reference",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "generated-reference",
+        "note": "Photorealistic style reference created for catalog"
+      }
+    },
+    {
+      "id": 76,
+      "slug": "terminal-cli",
+      "name": "Terminal / CLI Aesthetic",
+      "category": "modern-tech",
+      "description": "Terminal aesthetic uses monospace type, phosphor greens/ambers, ASCII frames, and command-line metaphors for developer-native trust and hacker clarity.",
+      "core_elements": [
+        "Monospace grids",
+        "phosphor green/amber",
+        "ASCII borders",
+        "cursor blink cues",
+        "dark CRT grounds",
+        "command metaphors"
+      ],
+      "mood": "Dev-native, precise, underground-clean",
+      "best_for": [
+        "dev tools",
+        "API docs",
+        "security products",
+        "infra dashboards"
+      ],
+      "domains": [
+        "tech",
+        "security",
+        "developer",
+        "saas",
+        "ai"
+      ],
+      "tags": [
+        "terminal",
+        "mono",
+        "hacker",
+        "dev"
+      ],
+      "image": "references/images/76-terminal-cli.jpg",
+      "image_source": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 77,
+      "slug": "holographic-ui",
+      "name": "Holographic UI",
+      "category": "modern-tech",
+      "description": "Holographic UI leans into iridescent foils, spectral shifts, chrome reflections, and sci-fi HUD frames — futuristic sheen for AI and Web3.",
+      "core_elements": [
+        "Iridescent gradients",
+        "foil textures",
+        "HUD frames",
+        "spectral highlights",
+        "chrome edges",
+        "scanline accents"
+      ],
+      "mood": "Futuristic, premium-sci-fi, luminous",
+      "best_for": [
+        "AI launches",
+        "Web3",
+        "gaming overlays",
+        "tech keynotes"
+      ],
+      "domains": [
+        "ai",
+        "web3",
+        "tech",
+        "gaming",
+        "entertainment"
+      ],
+      "tags": [
+        "iridescent",
+        "hud",
+        "sci-fi",
+        "foil"
+      ],
+      "image": "references/images/77-holographic-ui.jpg",
+      "image_source": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 78,
+      "slug": "kinetic-ui",
+      "name": "Kinetic Typography UI",
+      "category": "modern-tech",
+      "description": "Kinetic UI makes motion the hierarchy: type that scales, splits, and scrolls as primary interface — editorial energy meeting product clarity.",
+      "core_elements": [
+        "Oversized animated type",
+        "scroll-driven reveals",
+        "split text",
+        "motion as hierarchy",
+        "sparse chrome",
+        "high contrast"
+      ],
+      "mood": "Energetic, editorial, performative",
+      "best_for": [
+        "agency sites",
+        "campaign landers",
+        "media brands",
+        "portfolio intros"
+      ],
+      "domains": [
+        "creative",
+        "editorial",
+        "entertainment",
+        "marketing"
+      ],
+      "tags": [
+        "motion",
+        "typography",
+        "scroll",
+        "performative"
+      ],
+      "image": "references/images/78-kinetic-ui.jpg",
+      "image_source": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 79,
+      "slug": "dark-cinematic",
+      "name": "Dark Cinematic UI",
+      "category": "modern-tech",
+      "description": "Dark Cinematic UI uses near-black canvases, controlled spotlighting, film grain, and letterboxed drama for media, AI, and premium product experiences.",
+      "core_elements": [
+        "Near-black canvases",
+        "spotlight hierarchy",
+        "film grain",
+        "letterbox framing",
+        "muted accent color",
+        "cinematic type"
+      ],
+      "mood": "Dramatic, premium, focused",
+      "best_for": [
+        "streaming",
+        "AI labs",
+        "luxury auto tech",
+        "creative tools"
+      ],
+      "domains": [
+        "entertainment",
+        "ai",
+        "tech",
+        "luxury",
+        "media"
+      ],
+      "tags": [
+        "dark",
+        "cinematic",
+        "grain",
+        "spotlight"
+      ],
+      "image": "references/images/79-dark-cinematic.jpg",
+      "image_source": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 80,
+      "slug": "generative-ai-aesthetic",
+      "name": "Generative AI Aesthetic",
+      "category": "modern-tech",
+      "description": "Visual language of generative AI products: latent-space gradients, particle fields, morphing meshes, and abstract neural glow — communicating intelligence without cliché robots.",
+      "core_elements": [
+        "Latent gradients",
+        "particle fields",
+        "morphing meshes",
+        "neural glow",
+        "abstract nodes",
+        "ambient motion"
+      ],
+      "mood": "Intelligent, ambient, emergent",
+      "best_for": [
+        "AI products",
+        "ML platforms",
+        "research labs",
+        "creative AI tools"
+      ],
+      "domains": [
+        "ai",
+        "tech",
+        "saas",
+        "research"
+      ],
+      "tags": [
+        "generative",
+        "neural",
+        "ambient",
+        "ai"
+      ],
+      "image": "references/images/80-generative-ai-aesthetic.jpg",
+      "image_source": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 81,
+      "slug": "retro-computing",
+      "name": "Retro Computing",
+      "category": "modern-tech",
+      "description": "Windows 95 / System 7 / early web nostalgia: beveled buttons, desktop metaphors, bitmap icons, and constrained palettes with affectionate irony.",
+      "core_elements": [
+        "Beveled controls",
+        "desktop icons",
+        "bitmap cursors",
+        "teal/gray palettes",
+        "window chrome",
+        "pixel-perfect UI"
+      ],
+      "mood": "Nostalgic, ironic, geek-warm",
+      "best_for": [
+        "indie tools",
+        "creative portfolios",
+        "retro games UX",
+        "meme brands"
+      ],
+      "domains": [
+        "tech",
+        "gaming",
+        "creative",
+        "entertainment"
+      ],
+      "tags": [
+        "win95",
+        "retro",
+        "bitmap",
+        "nostalgia"
+      ],
+      "image": "references/images/81-retro-computing.jpg",
+      "image_source": "https://images.rawpixel.com/image_png_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2pvYjcyOS0wNTYtcC5wbmc.png",
+      "medium_id": null,
+      "image_credit": {
+        "title": "Retro computer silhouette png sticker",
+        "provider": "rawpixel",
+        "url": "https://images.rawpixel.com/image_png_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2pvYjcyOS0wNTYtcC5wbmc.png",
+        "foreign": "https://www.rawpixel.com/image/6819014/png-sticker-public-domain"
+      }
+    },
+    {
+      "id": 82,
+      "slug": "isometric-tech",
+      "name": "Isometric Tech",
+      "category": "modern-tech",
+      "description": "Isometric illustration systems show products as miniature 3D worlds — consistent 30° grids, soft shading, and explorable scenes for SaaS explainer clarity.",
+      "core_elements": [
+        "30° isometric grid",
+        "miniature scenes",
+        "soft cell shading",
+        "exploded diagrams",
+        "consistent icon world",
+        "pastel tech palettes"
+      ],
+      "mood": "Clear, playful-serious, explainer-friendly",
+      "best_for": [
+        "SaaS marketing",
+        "onboarding",
+        "product tours",
+        "fintech explainers"
+      ],
+      "domains": [
+        "saas",
+        "tech",
+        "finance",
+        "productivity",
+        "education"
+      ],
+      "tags": [
+        "isometric",
+        "explainer",
+        "3d",
+        "saas"
+      ],
+      "image": "references/images/82-isometric-tech.jpg",
+      "image_source": "https://coimages.sciencemuseumgroup.org.uk/115/575/large_ds100924.jpg",
+      "medium_id": null,
+      "image_credit": {
+        "title": "It's Quicker by Rail - Explore Lincolnshire by LNER",
+        "provider": "sciencemuseum",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/115/575/large_ds100924.jpg",
+        "foreign": "https://collection.sciencemuseumgroup.org.uk/objects/co230903/its-quicker-by-rail-explore-lincolnshire-by-lner"
+      }
+    },
+    {
+      "id": 83,
+      "slug": "flat-design-2",
+      "name": "Flat Design 2.0",
+      "category": "modern-tech",
+      "description": "Flat 2.0 restores subtle shadows, layered cards, and micro-depth to classic flat design — clarity first with just enough elevation for hierarchy.",
+      "core_elements": [
+        "Flat color fields",
+        "subtle elevation",
+        "simple icons",
+        "generous whitespace",
+        "system sans",
+        "card layers"
+      ],
+      "mood": "Clear, efficient, universally modern",
+      "best_for": [
+        "enterprise apps",
+        "govtech",
+        "banks",
+        "large-scale products"
+      ],
+      "domains": [
+        "finance",
+        "government",
+        "saas",
+        "enterprise",
+        "health"
+      ],
+      "tags": [
+        "flat",
+        "elevation",
+        "clear",
+        "system"
+      ],
+      "image": "references/images/83-flat-design-2.jpg",
+      "image_source": "generated-design-reference",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "generated-reference",
+        "note": "Photorealistic style reference created for catalog"
+      }
+    },
+    {
+      "id": 84,
+      "slug": "duotone-digital",
+      "name": "Duotone Digital",
+      "category": "modern-tech",
+      "description": "Duotone overlays map photography into two-tone brand colors for instant cohesion — bold, campaign-ready, and fast to systemize across web and social.",
+      "core_elements": [
+        "Two-tone photo maps",
+        "high contrast silhouettes",
+        "brand color locking",
+        "halftone optional",
+        "full-bleed media",
+        "simple type locks"
+      ],
+      "mood": "Bold, campaign-ready, cohesive",
+      "best_for": [
+        "marketing sites",
+        "music brands",
+        "nonprofit campaigns",
+        "event pages"
+      ],
+      "domains": [
+        "marketing",
+        "music",
+        "nonprofit",
+        "events",
+        "entertainment"
+      ],
+      "tags": [
+        "duotone",
+        "photo",
+        "campaign",
+        "bold"
+      ],
+      "image": "references/images/84-duotone-digital.jpg",
+      "image_source": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 85,
+      "slug": "swiss-style",
+      "name": "Swiss / International Typographic",
+      "category": "editorial-brand",
+      "description": "Swiss Style prioritizes grid, Helvetica-like neutrality, asymmetric balance, and objective photography — modernist clarity that still defines corporate and cultural design.",
+      "core_elements": [
+        "Strict grids",
+        "neutral sans",
+        "asymmetric layouts",
+        "flush left type",
+        "objective photos",
+        "mathematical spacing"
+      ],
+      "mood": "Objective, precise, timeless-modern",
+      "best_for": [
+        "corporate identity",
+        "museums",
+        "architecture firms",
+        "serious SaaS"
+      ],
+      "domains": [
+        "corporate",
+        "architecture",
+        "education",
+        "saas",
+        "finance"
+      ],
+      "tags": [
+        "swiss",
+        "grid",
+        "helvetica",
+        "modernist"
+      ],
+      "image": "references/images/85-swiss-style.jpg",
+      "image_source": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 86,
+      "slug": "scandinavian-minimal",
+      "name": "Scandinavian Minimal",
+      "category": "nature-wellness",
+      "description": "Scandinavian minimalism: pale woods, airy whitespace, functional beauty, and quiet typography — hygge clarity without coldness.",
+      "core_elements": [
+        "Pale woods",
+        "airy whitespace",
+        "functional forms",
+        "muted Nordic palette",
+        "clean sans",
+        "tactile quiet"
+      ],
+      "mood": "Calm, honest, livable",
+      "best_for": [
+        "home brands",
+        "wellness",
+        "furniture",
+        "calm productivity"
+      ],
+      "domains": [
+        "home",
+        "wellness",
+        "lifestyle",
+        "saas",
+        "health"
+      ],
+      "tags": [
+        "nordic",
+        "minimal",
+        "hygge",
+        "calm"
+      ],
+      "image": "references/images/86-scandinavian-minimal.jpg",
+      "image_source": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 87,
+      "slug": "biophilic",
+      "name": "Biophilic",
+      "category": "nature-wellness",
+      "description": "Biophilic design brings living nature into interfaces and spaces: organic curves, plant life, daylight simulation, and materials that reduce stress.",
+      "core_elements": [
+        "Living plant imagery",
+        "organic curves",
+        "daylight tones",
+        "natural materials",
+        "soft bio greens",
+        "breathing space"
+      ],
+      "mood": "Restorative, alive, grounded",
+      "best_for": [
+        "health apps",
+        "workspaces",
+        "eco brands",
+        "hospitality"
+      ],
+      "domains": [
+        "health",
+        "wellness",
+        "home",
+        "hospitality",
+        "sustainability"
+      ],
+      "tags": [
+        "nature",
+        "organic",
+        "calm",
+        "green"
+      ],
+      "image": "references/images/87-biophilic.jpg",
+      "image_source": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1400&q=80"
+      }
+    },
+    {
+      "id": 88,
+      "slug": "maximalism",
+      "name": "Maximalism",
+      "category": "editorial-brand",
+      "description": "Maximalism layers pattern, color, and ornament without apology — more is more, curated chaos with intentional density and personality.",
+      "core_elements": [
+        "Layered patterns",
+        "saturated palettes",
+        "mixed motifs",
+        "dense composition",
+        "expressive type",
+        "horror vacui energy"
+      ],
+      "mood": "Exuberant, personality-forward, bold",
+      "best_for": [
+        "fashion",
+        "hospitality",
+        "cultural festivals",
+        "creative brands"
+      ],
+      "domains": [
+        "fashion",
+        "hospitality",
+        "events",
+        "creative",
+        "retail"
+      ],
+      "tags": [
+        "dense",
+        "colorful",
+        "ornament",
+        "expressive"
+      ],
+      "image": "references/images/88-maximalism.jpg",
+      "image_source": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 89,
+      "slug": "risograph",
+      "name": "Risograph",
+      "category": "experimental",
+      "description": "Risograph print aesthetic: misregistered spot colors, grainy ink, limited fluorescent palettes, and DIY zine energy — handmade print for digital.",
+      "core_elements": [
+        "Spot color overlaps",
+        "misregistration",
+        "grainy ink",
+        "fluorescent limited palette",
+        "zine layouts",
+        "print texture"
+      ],
+      "mood": "DIY, vibrant, art-school",
+      "best_for": [
+        "zines",
+        "music posters",
+        "indie brands",
+        "cultural festivals"
+      ],
+      "domains": [
+        "creative",
+        "music",
+        "art",
+        "events",
+        "editorial"
+      ],
+      "tags": [
+        "print",
+        "grain",
+        "fluorescent",
+        "zine"
+      ],
+      "image": "references/images/89-risograph.jpg",
+      "image_source": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1400&q=80"
+      }
+    },
+    {
+      "id": 90,
+      "slug": "afrofuturism",
+      "name": "Afrofuturism",
+      "category": "cultural-folk",
+      "description": "Afrofuturism imagines Black futures through sci-fi, ancestral motif, cosmic symbolism, and bold speculative design — past and future in one frame.",
+      "core_elements": [
+        "Cosmic symbolism",
+        "ancestral motifs",
+        "metallic futurism",
+        "bold patterned textiles",
+        "speculative iconography",
+        "rich jewel tones"
+      ],
+      "mood": "Visionary, powerful, speculative",
+      "best_for": [
+        "music",
+        "film",
+        "cultural tech",
+        "fashion campaigns"
+      ],
+      "domains": [
+        "music",
+        "entertainment",
+        "fashion",
+        "culture",
+        "tech"
+      ],
+      "tags": [
+        "speculative",
+        "cosmic",
+        "cultural",
+        "futurist"
+      ],
+      "image": "references/images/90-afrofuturism.jpg",
+      "image_source": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1400&q=80"
+      }
+    },
+    {
+      "id": 91,
+      "slug": "ukiyo-e",
+      "name": "Ukiyo-e",
+      "category": "cultural-folk",
+      "description": "Japanese woodblock print language: flat color planes, expressive outlines, wave and landscape motifs, and elegant asymmetry from Edo popular art.",
+      "core_elements": [
+        "Flat color planes",
+        "expressive outlines",
+        "wave motifs",
+        "asymmetric crops",
+        "limited print palettes",
+        "nature-human scenes"
+      ],
+      "mood": "Poetic, graphic, timeless-Japanese",
+      "best_for": [
+        "travel",
+        "sake/tea brands",
+        "editorial",
+        "cultural exhibitions"
+      ],
+      "domains": [
+        "travel",
+        "food",
+        "culture",
+        "editorial",
+        "lifestyle"
+      ],
+      "tags": [
+        "japanese",
+        "woodblock",
+        "wave",
+        "flat"
+      ],
+      "image": "references/images/91-ukiyo-e.jpg",
+      "image_source": "https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 92,
+      "slug": "constructivism",
+      "name": "Constructivism",
+      "category": "editorial-brand",
+      "description": "Russian Constructivism: diagonals, photomontage, industrial sans, red-black-gray propaganda energy — revolutionary geometry for urgent messaging.",
+      "core_elements": [
+        "Diagonal axes",
+        "photomontage",
+        "industrial sans",
+        "red-black-gray",
+        "geometric blocks",
+        "urgent hierarchy"
+      ],
+      "mood": "Urgent, industrial, revolutionary",
+      "best_for": [
+        "political campaigns",
+        "art posters",
+        "bold launches",
+        "museum shows"
+      ],
+      "domains": [
+        "marketing",
+        "art",
+        "editorial",
+        "events",
+        "nonprofit"
+      ],
+      "tags": [
+        "soviet",
+        "diagonal",
+        "montage",
+        "urgent"
+      ],
+      "image": "references/images/92-constructivism.jpg",
+      "image_source": "generated-design-reference",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "generated-reference",
+        "note": "Photorealistic style reference created for catalog"
+      }
+    },
+    {
+      "id": 93,
+      "slug": "psychedelic",
+      "name": "Psychedelic",
+      "category": "experimental",
+      "description": "Psychedelic design warps type into liquid forms, stacks vibrating complementary colors, and channels 1960s poster excess for altered-state energy.",
+      "core_elements": [
+        "Warped lettering",
+        "vibrating complements",
+        "liquid forms",
+        "poster density",
+        "optical tricks",
+        "saturated floods"
+      ],
+      "mood": "Altered, electric, maximal-trip",
+      "best_for": [
+        "music festivals",
+        "cannabis brands",
+        "creative campaigns",
+        "album art"
+      ],
+      "domains": [
+        "music",
+        "events",
+        "entertainment",
+        "creative"
+      ],
+      "tags": [
+        "60s",
+        "warped",
+        "optical",
+        "festival"
+      ],
+      "image": "references/images/93-psychedelic.jpg",
+      "image_source": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 94,
+      "slug": "editorial-magazine",
+      "name": "Editorial Magazine",
+      "category": "editorial-brand",
+      "description": "Magazine editorial design: strong display type, pull quotes, photography hierarchy, and column systems that feel curated and story-led.",
+      "core_elements": [
+        "Display + body pairing",
+        "pull quotes",
+        "photo-led spreads",
+        "column grids",
+        "elegant rules",
+        "story pacing"
+      ],
+      "mood": "Curated, literate, prestigious",
+      "best_for": [
+        "media sites",
+        "thought leadership",
+        "luxury content",
+        "newsletters"
+      ],
+      "domains": [
+        "editorial",
+        "media",
+        "luxury",
+        "saas",
+        "finance"
+      ],
+      "tags": [
+        "magazine",
+        "typography",
+        "story",
+        "curated"
+      ],
+      "image": "references/images/94-editorial-magazine.jpg",
+      "image_source": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 95,
+      "slug": "soft-pastel-modern",
+      "name": "Soft Pastel Modern",
+      "category": "nature-wellness",
+      "description": "Soft pastel modern uses powder hues, rounded geometry, and gentle contrast for approachable beauty, health, and lifestyle products.",
+      "core_elements": [
+        "Powder pastel palette",
+        "rounded geometry",
+        "gentle contrast",
+        "soft gradients",
+        "friendly sans",
+        "airiness"
+      ],
+      "mood": "Gentle, optimistic, approachable",
+      "best_for": [
+        "beauty",
+        "women's health",
+        "lifestyle apps",
+        "kids-adjacent brands"
+      ],
+      "domains": [
+        "beauty",
+        "health",
+        "lifestyle",
+        "consumer",
+        "wellness"
+      ],
+      "tags": [
+        "pastel",
+        "soft",
+        "friendly",
+        "modern"
+      ],
+      "image": "references/images/95-soft-pastel-modern.jpg",
+      "image_source": "https://images.unsplash.com/photo-1615529328331-f8917597711f?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1615529328331-f8917597711f?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 96,
+      "slug": "memphis-illustration",
+      "name": "Corporate Memphis / Flat Character",
+      "category": "editorial-brand",
+      "description": "Flat vector character illustration with long limbs, pastel fills, and diverse abstract people — friendly SaaS storytelling (use thoughtfully to avoid cliché).",
+      "core_elements": [
+        "Long-limb figures",
+        "pastel flat fills",
+        "abstract diverse people",
+        "simple props",
+        "friendly scenes",
+        "vector clarity"
+      ],
+      "mood": "Friendly, inclusive, SaaS-default",
+      "best_for": [
+        "SaaS empty states",
+        "HR tech",
+        "onboarding",
+        "B2B marketing"
+      ],
+      "domains": [
+        "saas",
+        "hr",
+        "tech",
+        "education",
+        "productivity"
+      ],
+      "tags": [
+        "illustration",
+        "vector",
+        "saas",
+        "characters"
+      ],
+      "image": "references/images/96-memphis-illustration.jpg",
+      "image_source": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1400&q=80"
+      }
+    },
+    {
+      "id": 97,
+      "slug": "letterpress",
+      "name": "Letterpress / Print Craft",
+      "category": "editorial-brand",
+      "description": "Letterpress craft shows ink squash, deboss, cotton paper tooth, and classic typographic restraint — tangible print luxury for digital brands.",
+      "core_elements": [
+        "Ink squash",
+        "deboss impression",
+        "cotton paper tooth",
+        "classic serif/sans",
+        "limited ink colors",
+        "tactile quiet"
+      ],
+      "mood": "Crafted, intimate, heritage-print",
+      "best_for": [
+        "wedding stationery",
+        "premium packaging",
+        "artisan brands",
+        "editorial"
+      ],
+      "domains": [
+        "weddings",
+        "artisan",
+        "editorial",
+        "luxury",
+        "beauty"
+      ],
+      "tags": [
+        "print",
+        "deboss",
+        "tactile",
+        "heritage"
+      ],
+      "image": "references/images/97-letterpress.jpg",
+      "image_source": "https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 98,
+      "slug": "mediterranean",
+      "name": "Mediterranean",
+      "category": "cultural-folk",
+      "description": "Mediterranean design evokes whitewashed walls, cobalt sea, terracotta, olive greens, and sun-bleached leisure — coastal warmth and simple geometry.",
+      "core_elements": [
+        "Whitewash + cobalt",
+        "terracotta accents",
+        "olive greens",
+        "sun-bleached textures",
+        "arched openings",
+        "simple ceramics"
+      ],
+      "mood": "Sunlit, leisurely, coastal",
+      "best_for": [
+        "hospitality",
+        "food wine",
+        "travel",
+        "home"
+      ],
+      "domains": [
+        "hospitality",
+        "food",
+        "travel",
+        "home",
+        "lifestyle"
+      ],
+      "tags": [
+        "coastal",
+        "terracotta",
+        "sun",
+        "leisure"
+      ],
+      "image": "references/images/98-mediterranean.jpg",
+      "image_source": "https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?auto=format&fit=crop&w=1400&q=80"
+      }
+    },
+    {
+      "id": 99,
+      "slug": "tropical-modern",
+      "name": "Tropical Modern",
+      "category": "nature-wellness",
+      "description": "Tropical modern mixes lush botanicals, breezy grids, cane/rattan texture, and contemporary type — resort calm with graphic plant life.",
+      "core_elements": [
+        "Lush botanicals",
+        "breezy layouts",
+        "rattan textures",
+        "humid greens",
+        "resort typography",
+        "shade-and-sun contrast"
+      ],
+      "mood": "Breezy, lush, vacation-calm",
+      "best_for": [
+        "resorts",
+        "beverage",
+        "travel",
+        "outdoor lifestyle"
+      ],
+      "domains": [
+        "hospitality",
+        "travel",
+        "food",
+        "lifestyle",
+        "outdoor"
+      ],
+      "tags": [
+        "tropical",
+        "botanical",
+        "resort",
+        "lush"
+      ],
+      "image": "references/images/99-tropical-modern.jpg",
+      "image_source": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "title": "unsplash curated",
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1400&q=80",
+        "foreign": null
+      }
+    },
+    {
+      "id": 100,
+      "slug": "anti-design",
+      "name": "Anti-Design",
+      "category": "experimental",
+      "description": "Anti-design intentionally breaks polish: colliding type, raw defaults, uncomfortable layouts, and internet-ugly sincerity as a statement against sameness.",
+      "core_elements": [
+        "Colliding type",
+        "default system UI",
+        "ugly-beautiful clash",
+        "broken grids",
+        "raw screenshots",
+        "ironic sincerity"
+      ],
+      "mood": "Disruptive, internet-native, anti-polish",
+      "best_for": [
+        "counterculture brands",
+        "art projects",
+        "meme platforms",
+        "radical campaigns"
+      ],
+      "domains": [
+        "creative",
+        "art",
+        "youth",
+        "entertainment",
+        "marketing"
+      ],
+      "tags": [
+        "ugly",
+        "internet",
+        "disruptive",
+        "raw"
+      ],
+      "image": "references/images/100-anti-design.jpg",
+      "image_source": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=1400&q=80",
+      "medium_id": null,
+      "image_credit": {
+        "provider": "unsplash",
+        "url": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=1400&q=80"
+      }
+    }
+  ],
+  "domain_index": {
+    "luxury": [
+      "neoclassical",
+      "baroque",
+      "filigree",
+      "acanthus",
+      "luxury-typography",
+      "art-deco",
+      "tenebrism",
+      "pichwai",
+      "mughal-miniature",
+      "tanjore",
+      "banarasi-textile",
+      "dark-cinematic",
+      "editorial-magazine",
+      "letterpress"
+    ],
+    "heritage": [
+      "neoclassical",
+      "filigree",
+      "acanthus",
+      "victorian",
+      "mughal-miniature",
+      "indo-saracenic"
+    ],
+    "education": [
+      "neoclassical",
+      "anthropomorphic",
+      "conceptual-sketch",
+      "bauhaus",
+      "pointillism",
+      "mixed-media",
+      "scrapbook",
+      "dark-magic-academia",
+      "light-academia",
+      "rebus",
+      "warli",
+      "kerala-mural",
+      "phad",
+      "claymorphism",
+      "isometric-tech",
+      "swiss-style",
+      "memphis-illustration"
+    ],
+    "law": [
+      "neoclassical"
+    ],
+    "finance-premium": [
+      "neoclassical",
+      "luxury-typography",
+      "art-deco"
+    ],
+    "events": [
+      "baroque",
+      "memphis",
+      "art-deco",
+      "graffiti",
+      "steampunk",
+      "south-west-wild-west",
+      "rangoli-kolam",
+      "duotone-digital",
+      "maximalism",
+      "risograph",
+      "constructivism",
+      "psychedelic"
+    ],
+    "editorial": [
+      "baroque",
+      "luxury-typography",
+      "victorian",
+      "art-nouveau",
+      "tenebrism",
+      "gothic",
+      "pointillism",
+      "mixed-media",
+      "surrealism",
+      "mid-century",
+      "dark-magic-academia",
+      "light-academia",
+      "modular-typography",
+      "neo-brutalism",
+      "mughal-miniature",
+      "kalighat",
+      "soft-brutalism",
+      "kinetic-ui",
+      "risograph",
+      "ukiyo-e",
+      "constructivism",
+      "editorial-magazine",
+      "letterpress"
+    ],
+    "fashion": [
+      "baroque",
+      "ethereal",
+      "luxury-typography",
+      "memphis",
+      "victorian",
+      "art-deco",
+      "kitsch",
+      "y2k",
+      "pop-art",
+      "graffiti",
+      "gothic",
+      "coquette",
+      "light-academia",
+      "madhubani",
+      "kalamkari",
+      "block-print",
+      "banarasi-textile",
+      "ajrakh",
+      "maximalism",
+      "afrofuturism"
+    ],
+    "wellness": [
+      "aurora",
+      "ethereal",
+      "japandi",
+      "bohemian",
+      "farmhouse-cottagecore",
+      "art-nouveau",
+      "wabi-sabi",
+      "warli",
+      "kalamkari",
+      "ajrakh",
+      "neumorphism",
+      "scandinavian-minimal",
+      "biophilic",
+      "soft-pastel-modern"
+    ],
+    "health": [
+      "aurora",
+      "ethereal",
+      "japandi",
+      "bento-box",
+      "wabi-sabi",
+      "glassmorphism",
+      "neumorphism",
+      "flat-design-2",
+      "scandinavian-minimal",
+      "biophilic",
+      "soft-pastel-modern"
+    ],
+    "tech": [
+      "aurora",
+      "pixel-art",
+      "y2k",
+      "cybercore",
+      "synthwave",
+      "bento-box",
+      "utilitarian",
+      "neo-frutiger-aero",
+      "glassmorphism",
+      "modular-typography",
+      "neo-brutalism",
+      "contemporary-desi",
+      "neumorphism",
+      "liquid-glass",
+      "spatial-ui",
+      "material-you",
+      "fluent-design",
+      "soft-brutalism",
+      "terminal-cli",
+      "holographic-ui",
+      "dark-cinematic",
+      "generative-ai-aesthetic",
+      "retro-computing",
+      "isometric-tech",
+      "afrofuturism",
+      "memphis-illustration"
+    ],
+    "spirituality": [
+      "aurora",
+      "ethereal",
+      "mystical-western",
+      "dark-magic-academia",
+      "pichwai",
+      "kerala-mural"
+    ],
+    "saas": [
+      "aurora",
+      "japandi",
+      "bauhaus",
+      "bento-box",
+      "neo-frutiger-aero",
+      "glassmorphism",
+      "neo-brutalism",
+      "contemporary-desi",
+      "neumorphism",
+      "claymorphism",
+      "liquid-glass",
+      "spatial-ui",
+      "material-you",
+      "fluent-design",
+      "soft-brutalism",
+      "terminal-cli",
+      "generative-ai-aesthetic",
+      "isometric-tech",
+      "flat-design-2",
+      "swiss-style",
+      "scandinavian-minimal",
+      "editorial-magazine",
+      "memphis-illustration"
+    ],
+    "beauty": [
+      "ethereal",
+      "acanthus",
+      "luxury-typography",
+      "shabby-chic",
+      "art-nouveau",
+      "kawaii",
+      "coquette",
+      "kalamkari",
+      "soft-pastel-modern",
+      "letterpress"
+    ],
+    "jewelry": [
+      "filigree",
+      "tanjore",
+      "banarasi-textile"
+    ],
+    "weddings": [
+      "filigree",
+      "acanthus",
+      "shabby-chic",
+      "scrapbook",
+      "madhubani",
+      "rangoli-kolam",
+      "banarasi-textile",
+      "letterpress"
+    ],
+    "kids": [
+      "anthropomorphic",
+      "kawaii",
+      "gond",
+      "claymorphism"
+    ],
+    "gaming": [
+      "anthropomorphic",
+      "pixel-art",
+      "cybercore",
+      "synthwave",
+      "steampunk",
+      "holographic-ui",
+      "retro-computing"
+    ],
+    "consumer": [
+      "anthropomorphic",
+      "pop-art",
+      "kawaii",
+      "scrapbook",
+      "rangoli-kolam",
+      "contemporary-desi",
+      "claymorphism",
+      "material-you",
+      "soft-pastel-modern"
+    ],
+    "health-consumer": [
+      "anthropomorphic"
+    ],
+    "entertainment": [
+      "pixel-art",
+      "memphis",
+      "mystical-western",
+      "kitsch",
+      "y2k",
+      "cybercore",
+      "synthwave",
+      "vaporwave",
+      "pop-art",
+      "tenebrism",
+      "gothic",
+      "steampunk",
+      "surrealism",
+      "dark-magic-academia",
+      "gond",
+      "pattachitra",
+      "phad",
+      "kalighat",
+      "dravidian-temple",
+      "spatial-ui",
+      "holographic-ui",
+      "kinetic-ui",
+      "dark-cinematic",
+      "retro-computing",
+      "duotone-digital",
+      "afrofuturism",
+      "psychedelic",
+      "anti-design"
+    ],
+    "creative": [
+      "pixel-art",
+      "conceptual-sketch",
+      "memphis",
+      "kitsch",
+      "brutalism",
+      "vaporwave",
+      "pointillism",
+      "mixed-media",
+      "surrealism",
+      "rebus",
+      "modular-typography",
+      "neo-brutalism",
+      "soft-brutalism",
+      "kinetic-ui",
+      "retro-computing",
+      "maximalism",
+      "risograph",
+      "psychedelic",
+      "anti-design"
+    ],
+    "productivity": [
+      "conceptual-sketch",
+      "bento-box",
+      "utilitarian",
+      "glassmorphism",
+      "neumorphism",
+      "liquid-glass",
+      "spatial-ui",
+      "material-you",
+      "fluent-design",
+      "isometric-tech",
+      "memphis-illustration"
+    ],
+    "architecture": [
+      "conceptual-sketch",
+      "bauhaus",
+      "indo-saracenic",
+      "swiss-style"
+    ],
+    "lifestyle": [
+      "japandi",
+      "bohemian",
+      "shabby-chic",
+      "farmhouse-cottagecore",
+      "mystical-western",
+      "coquette",
+      "mid-century",
+      "scrapbook",
+      "light-academia",
+      "wabi-sabi",
+      "south-west-wild-west",
+      "nautical",
+      "block-print",
+      "ajrakh",
+      "scandinavian-minimal",
+      "ukiyo-e",
+      "soft-pastel-modern",
+      "mediterranean",
+      "tropical-modern"
+    ],
+    "home": [
+      "japandi",
+      "shabby-chic",
+      "farmhouse-cottagecore",
+      "mid-century",
+      "pichwai",
+      "block-print",
+      "scandinavian-minimal",
+      "biophilic",
+      "mediterranean"
+    ],
+    "travel": [
+      "bohemian",
+      "south-west-wild-west",
+      "nautical",
+      "pattachitra",
+      "kerala-mural",
+      "phad",
+      "dravidian-temple",
+      "ukiyo-e",
+      "mediterranean",
+      "tropical-modern"
+    ],
+    "artisan": [
+      "bohemian",
+      "art-nouveau",
+      "madhubani",
+      "block-print",
+      "ajrakh",
+      "letterpress"
+    ],
+    "food": [
+      "farmhouse-cottagecore",
+      "kawaii",
+      "wabi-sabi",
+      "nautical",
+      "madhubani",
+      "warli",
+      "gond",
+      "ukiyo-e",
+      "mediterranean",
+      "tropical-modern"
+    ],
+    "food-premium": [
+      "victorian"
+    ],
+    "hospitality": [
+      "art-deco",
+      "mid-century",
+      "nautical",
+      "kalamkari",
+      "pichwai",
+      "mughal-miniature",
+      "indo-saracenic",
+      "biophilic",
+      "maximalism",
+      "mediterranean",
+      "tropical-modern"
+    ],
+    "music": [
+      "mystical-western",
+      "synthwave",
+      "vaporwave",
+      "graffiti",
+      "gothic",
+      "duotone-digital",
+      "risograph",
+      "afrofuturism",
+      "psychedelic"
+    ],
+    "youth": [
+      "y2k",
+      "graffiti",
+      "anti-design"
+    ],
+    "product": [
+      "bauhaus"
+    ],
+    "finance": [
+      "bauhaus",
+      "bento-box",
+      "utilitarian",
+      "neo-frutiger-aero",
+      "glassmorphism",
+      "contemporary-desi",
+      "claymorphism",
+      "liquid-glass",
+      "fluent-design",
+      "isometric-tech",
+      "flat-design-2",
+      "swiss-style",
+      "editorial-magazine"
+    ],
+    "art": [
+      "brutalism",
+      "vaporwave",
+      "tenebrism",
+      "pointillism",
+      "mixed-media",
+      "surrealism",
+      "kalighat",
+      "risograph",
+      "constructivism",
+      "anti-design"
+    ],
+    "tech-experimental": [
+      "brutalism"
+    ],
+    "security": [
+      "cybercore",
+      "terminal-cli"
+    ],
+    "retail": [
+      "pop-art",
+      "contemporary-desi",
+      "maximalism"
+    ],
+    "industrial": [
+      "utilitarian"
+    ],
+    "government": [
+      "utilitarian",
+      "indo-saracenic",
+      "flat-design-2"
+    ],
+    "web3": [
+      "neo-frutiger-aero",
+      "holographic-ui"
+    ],
+    "outdoor": [
+      "south-west-wild-west",
+      "tropical-modern"
+    ],
+    "branding": [
+      "rebus",
+      "modular-typography"
+    ],
+    "india": [
+      "madhubani",
+      "warli",
+      "gond",
+      "kalamkari",
+      "pattachitra",
+      "pichwai",
+      "mughal-miniature",
+      "tanjore",
+      "rangoli-kolam",
+      "block-print",
+      "kerala-mural",
+      "phad",
+      "kalighat",
+      "indo-saracenic",
+      "contemporary-desi",
+      "banarasi-textile",
+      "ajrakh",
+      "dravidian-temple"
+    ],
+    "culture": [
+      "madhubani",
+      "warli",
+      "gond",
+      "pattachitra",
+      "tanjore",
+      "rangoli-kolam",
+      "kerala-mural",
+      "phad",
+      "kalighat",
+      "dravidian-temple",
+      "afrofuturism",
+      "ukiyo-e"
+    ],
+    "nonprofit": [
+      "warli",
+      "duotone-digital",
+      "constructivism"
+    ],
+    "religion": [
+      "pattachitra",
+      "tanjore",
+      "dravidian-temple"
+    ],
+    "ai": [
+      "liquid-glass",
+      "spatial-ui",
+      "terminal-cli",
+      "holographic-ui",
+      "dark-cinematic",
+      "generative-ai-aesthetic"
+    ],
+    "mobile": [
+      "material-you"
+    ],
+    "enterprise": [
+      "fluent-design",
+      "flat-design-2"
+    ],
+    "developer": [
+      "terminal-cli"
+    ],
+    "marketing": [
+      "kinetic-ui",
+      "duotone-digital",
+      "constructivism",
+      "anti-design"
+    ],
+    "media": [
+      "dark-cinematic",
+      "editorial-magazine"
+    ],
+    "research": [
+      "generative-ai-aesthetic"
+    ],
+    "corporate": [
+      "swiss-style"
+    ],
+    "sustainability": [
+      "biophilic"
+    ],
+    "hr": [
+      "memphis-illustration"
+    ]
+  },
+  "category_index": {
+    "classical-ornamental": [
+      "neoclassical",
+      "baroque",
+      "filigree",
+      "acanthus",
+      "victorian",
+      "art-deco",
+      "art-nouveau",
+      "tenebrism",
+      "gothic"
+    ],
+    "modern-tech": [
+      "aurora",
+      "cybercore",
+      "neo-frutiger-aero",
+      "neumorphism",
+      "claymorphism",
+      "liquid-glass",
+      "spatial-ui",
+      "material-you",
+      "fluent-design",
+      "soft-brutalism",
+      "terminal-cli",
+      "holographic-ui",
+      "kinetic-ui",
+      "dark-cinematic",
+      "generative-ai-aesthetic",
+      "retro-computing",
+      "isometric-tech",
+      "flat-design-2",
+      "duotone-digital"
+    ],
+    "nature-wellness": [
+      "ethereal",
+      "japandi",
+      "farmhouse-cottagecore",
+      "wabi-sabi",
+      "scandinavian-minimal",
+      "biophilic",
+      "soft-pastel-modern",
+      "tropical-modern"
+    ],
+    "editorial-brand": [
+      "anthropomorphic",
+      "luxury-typography",
+      "bauhaus",
+      "pop-art",
+      "coquette",
+      "light-academia",
+      "rebus",
+      "modular-typography",
+      "swiss-style",
+      "maximalism",
+      "constructivism",
+      "editorial-magazine",
+      "memphis-illustration",
+      "letterpress"
+    ],
+    "retro-nostalgia": [
+      "pixel-art",
+      "memphis",
+      "kitsch",
+      "y2k",
+      "synthwave",
+      "vaporwave",
+      "steampunk",
+      "mid-century"
+    ],
+    "experimental": [
+      "conceptual-sketch",
+      "brutalism",
+      "pointillism",
+      "mixed-media",
+      "surrealism",
+      "risograph",
+      "psychedelic",
+      "anti-design"
+    ],
+    "cultural-folk": [
+      "bohemian",
+      "shabby-chic",
+      "mystical-western",
+      "graffiti",
+      "kawaii",
+      "scrapbook",
+      "dark-magic-academia",
+      "south-west-wild-west",
+      "nautical",
+      "afrofuturism",
+      "ukiyo-e",
+      "mediterranean"
+    ],
+    "digital-ui": [
+      "bento-box",
+      "utilitarian",
+      "glassmorphism",
+      "neo-brutalism"
+    ],
+    "indian-heritage": [
+      "madhubani",
+      "warli",
+      "gond",
+      "kalamkari",
+      "pattachitra",
+      "pichwai",
+      "mughal-miniature",
+      "tanjore",
+      "rangoli-kolam",
+      "block-print",
+      "kerala-mural",
+      "phad",
+      "kalighat",
+      "indo-saracenic",
+      "contemporary-desi",
+      "banarasi-textile",
+      "ajrakh",
+      "dravidian-temple"
+    ]
+  }
+}

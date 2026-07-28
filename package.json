@@ -1,0 +1,7 @@
+{
+  "name": "design-styles-skill",
+  "version": "1.0.0",
+  "description": "100 named design styles Agent Skill for Cursor, Claude Code, Codex, and more",
+  "keywords": ["agent-skills", "design", "ui", "indian-design", "cursor", "claude"],
+  "license": "MIT"
+}
