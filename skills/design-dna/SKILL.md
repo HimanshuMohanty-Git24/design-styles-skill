@@ -1,18 +1,18 @@
 ---
-name: design-styles
+name: design-dna
 description: >-
-  Select and apply one of 100 named visual design styles — including Indian
-  heritage (Madhubani, Warli, Gond, Kalamkari, Pichwai, Contemporary Desi),
-  modern tech (Liquid Glass, Spatial UI, Claymorphism, Terminal, Generative AI),
-  and global classics — when designing websites, UI, brand systems, or AI image
-  prompts. Use when the user asks for a design style, aesthetic, moodboard,
-  Indian/desi look, tech UI language, or domain-matched visuals (health, finance,
-  culture, SaaS, fashion).
+  Design DNA — select and apply one of 100 named visual design styles (Indian
+  heritage, modern tech UI, global classics) when designing websites, UI, brand
+  systems, or AI image prompts. Use when the user asks for a design style,
+  aesthetic direction, moodboard, design DNA, Indian/desi look, tech UI
+  language, or domain-matched visuals (health, finance, culture, SaaS, fashion).
 ---
 
-# Design Styles (100-Style Vocabulary)
+# Design DNA (100-Style Vocabulary)
 
-Pick a **named style**, load its DNA, apply it consistently to websites, UI, branding, or generative prompts.
+Pick a **named style**, load its **DNA** (elements, mood, tokens), apply it consistently to websites, UI, branding, or generative prompts.
+
+**Live catalog:** https://himanshumohanty-git24.github.io/design-dna-skill/
 
 - Original 50: [UX Planet / Himanshu Bhardwaj](https://uxplanet.org/50-design-styles-every-designer-should-know-for-better-prompting-56c09d55db62)
 - Expanded 51–100: Indian heritage, modern tech/UI systems, and strong global languages
@@ -99,7 +99,7 @@ Treat Indian heritage styles as **living cultural languages**, not decoration ki
 | Full JSON | [styles.json](styles.json) |
 | One style | [styles/NN-slug.md](styles/) |
 | Visuals | [references/images/](references/images/) |
-| Browse UI | `catalog/index.html` |
+| Browse UI | https://himanshumohanty-git24.github.io/design-dna-skill/ |
 
 ## Rules
 

@@ -11,9 +11,11 @@
       "total": 100
     },
     "package": {
-      "name": "design-styles",
+      "name": "design-dna",
+      "repo": "design-dna-skill",
       "format": "agent-skills",
-      "install": "npx skills add <owner>/<repo>@design-styles -g -y"
+      "install": "npx skills add HimanshuMohanty-Git24/design-dna-skill@design-dna -g -y",
+      "catalog": "https://himanshumohanty-git24.github.io/design-dna-skill/"
     }
   },
   "cover_image": "images/00-cover.jpg",

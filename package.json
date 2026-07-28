@@ -1,7 +1,8 @@
 {
-  "name": "design-styles-skill",
-  "version": "1.0.0",
-  "description": "100 named design styles Agent Skill for Cursor, Claude Code, Codex, and more",
-  "keywords": ["agent-skills", "design", "ui", "indian-design", "cursor", "claude"],
+  "name": "design-dna-skill",
+  "version": "1.1.0",
+  "description": "Design DNA — 100 named design styles Agent Skill for Cursor, Claude Code, Codex, and more",
+  "homepage": "https://himanshumohanty-git24.github.io/design-dna-skill/",
+  "keywords": ["agent-skills", "design-dna", "design", "ui", "indian-design", "cursor", "claude"],
   "license": "MIT"
 }

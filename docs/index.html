@@ -1,4 +1,137 @@
-{
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Design DNA — 100 Visual Styles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f3efe6;
+      --bg-deep: #e8e1d4;
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --line: #cfc5b4;
+      --accent: #0f5c4c;
+      --accent-soft: #d7ebe4;
+      --india: #9b2226;
+      --tech: #1d4e89;
+      --panel: rgba(255, 252, 246, 0.92);
+      --shadow: 0 18px 40px rgba(28, 25, 21, 0.08);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: "IBM Plex Sans", sans-serif;
+      background:
+        radial-gradient(1200px 600px at 10% -10%, #fff8ea 0%, transparent 55%),
+        radial-gradient(900px 500px at 100% 0%, #dceee8 0%, transparent 50%),
+        radial-gradient(700px 400px at 50% 100%, #f5d6c8 0%, transparent 45%),
+        linear-gradient(180deg, var(--bg) 0%, var(--bg-deep) 100%);
+      min-height: 100vh;
+    }
+    .wrap { width: min(1240px, calc(100% - 2rem)); margin: 0 auto; }
+    header.hero { padding: 3.2rem 0 1.6rem; display: grid; gap: 1rem; }
+    .eyebrow {
+      display: inline-flex; gap: 0.5rem; align-items: center;
+      color: var(--accent); font-weight: 600; letter-spacing: 0.04em;
+      text-transform: uppercase; font-size: 0.78rem;
+    }
+    h1 {
+      font-family: Fraunces, Georgia, serif;
+      font-size: clamp(2.3rem, 5vw, 3.8rem);
+      line-height: 1.05; margin: 0; max-width: 16ch;
+    }
+    .lede { max-width: 62ch; color: var(--muted); font-size: 1.05rem; line-height: 1.55; margin: 0; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; color: var(--muted); font-size: 0.92rem; }
+    .meta a { color: var(--accent); }
+    .cat-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.4rem; }
+    .pill {
+      border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+      border-radius: 999px; padding: 0.4rem 0.75rem; font-size: 0.8rem; cursor: pointer; font-weight: 500;
+    }
+    .pill.active { background: var(--accent); color: #f7fffb; border-color: transparent; }
+    .pill.india.active { background: var(--india); }
+    .pill.tech.active { background: var(--tech); }
+    .toolbar {
+      position: sticky; top: 0; z-index: 20; backdrop-filter: blur(14px);
+      background: rgba(243, 239, 230, 0.86); border-block: 1px solid var(--line);
+      margin-block: 1rem 1.4rem;
+    }
+    .toolbar-inner { display: grid; gap: 0.85rem; padding: 0.9rem 0; }
+    .controls { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr auto; gap: 0.65rem; }
+    @media (max-width: 980px) { .controls { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .controls { grid-template-columns: 1fr; } }
+    input, select, button {
+      font: inherit; border-radius: 12px; border: 1px solid var(--line);
+      background: var(--panel); color: var(--ink); padding: 0.72rem 0.85rem;
+    }
+    input:focus, select:focus, button:focus {
+      outline: 2px solid color-mix(in srgb, var(--accent) 45%, white); outline-offset: 1px;
+    }
+    button { cursor: pointer; background: var(--accent); color: #f7fffb; border-color: transparent; font-weight: 600; }
+    button.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+    .stats { display: flex; gap: 1rem; flex-wrap: wrap; color: var(--muted); font-size: 0.9rem; }
+    .stats strong { color: var(--ink); }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 1.05rem; padding-bottom: 4rem;
+    }
+    article.card {
+      background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+      overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column;
+      transition: transform 180ms ease, box-shadow 180ms ease; animation: rise 420ms ease both; cursor: pointer;
+    }
+    article.card:hover { transform: translateY(-4px); box-shadow: 0 22px 48px rgba(28, 25, 21, 0.12); }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    .thumb { aspect-ratio: 4 / 3; background: #ddd6c8; overflow: hidden; }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .body { padding: 1rem 1.05rem 1.15rem; display: grid; gap: 0.5rem; flex: 1; }
+    .num { font-size: 0.72rem; font-weight: 600; color: var(--accent); letter-spacing: 0.04em; }
+    .num.india { color: var(--india); }
+    .num.tech { color: var(--tech); }
+    h2 { font-family: Fraunces, Georgia, serif; font-size: 1.28rem; margin: 0; line-height: 1.15; }
+    .mood { color: var(--muted); font-size: 0.9rem; margin: 0; }
+    .chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.15rem; }
+    .chip {
+      font-size: 0.7rem; padding: 0.26rem 0.5rem; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent); font-weight: 500;
+    }
+    .chip.tag { background: #efe8da; color: var(--muted); }
+    .chip.cat { background: #e8eef7; color: var(--tech); }
+    .chip.cat.india { background: #fde8e8; color: var(--india); }
+    dialog {
+      border: 1px solid var(--line); border-radius: 22px; padding: 0;
+      width: min(940px, calc(100% - 1.5rem)); background: #fffdf8;
+      box-shadow: var(--shadow); max-height: calc(100vh - 2rem);
+    }
+    dialog::backdrop { background: rgba(28, 25, 21, 0.45); backdrop-filter: blur(4px); }
+    .dlg { display: grid; grid-template-columns: 1.05fr 1fr; max-height: calc(100vh - 2rem); }
+    @media (max-width: 760px) { .dlg { grid-template-columns: 1fr; overflow: auto; } }
+    .dlg-img { background: #ddd6c8; min-height: 280px; }
+    .dlg-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .dlg-body {
+      padding: 1.35rem 1.4rem 1.5rem; overflow: auto; display: grid; gap: 0.7rem; align-content: start;
+    }
+    .dlg-body h3 { font-family: Fraunces, Georgia, serif; font-size: 1.75rem; margin: 0; }
+    .dlg-body p { margin: 0; line-height: 1.55; color: var(--muted); }
+    .dlg-body ul { margin: 0; padding-left: 1.1rem; color: var(--ink); }
+    .dlg-body h4 {
+      margin: 0.35rem 0 0; font-size: 0.82rem; letter-spacing: 0.04em;
+      text-transform: uppercase; color: var(--accent);
+    }
+    .close-row { display: flex; justify-content: space-between; gap: 0.75rem; align-items: center; }
+    .empty { grid-column: 1 / -1; text-align: center; padding: 3rem 1rem; color: var(--muted); }
+    footer {
+      border-top: 1px solid var(--line); padding: 1.5rem 0 2.5rem; color: var(--muted); font-size: 0.88rem;
+    }
+  </style>
+<script type="application/json" id="catalog-data">{
   "source": {
     "title": "50 Design Styles Every Designer Should Know for Better Prompting",
     "author": "Himanshu Bhardwaj",
@@ -11,12 +144,14 @@
       "total": 100
     },
     "package": {
-      "name": "design-styles",
+      "name": "design-dna",
+      "repo": "design-dna-skill",
       "format": "agent-skills",
-      "install": "npx skills add <owner>/<repo>@design-styles -g -y"
+      "install": "npx skills add HimanshuMohanty-Git24/design-dna-skill@design-dna -g -y",
+      "catalog": "https://himanshumohanty-git24.github.io/design-dna-skill/"
     }
   },
-  "cover_image": "references/images/00-cover.jpg",
+  "cover_image": "images/00-cover.jpg",
   "styles": [
     {
       "id": 1,
@@ -52,7 +187,7 @@
         "symmetric",
         "formal"
       ],
-      "image": "references/images/01-neoclassical.jpg",
+      "image": "images/01-neoclassical.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*k1t015KDXp45iwzb7rrD6w.png",
       "medium_id": "1*k1t015KDXp45iwzb7rrD6w.png",
       "category": "classical-ornamental"
@@ -87,7 +222,7 @@
         "dramatic",
         "opulent"
       ],
-      "image": "references/images/02-baroque.jpg",
+      "image": "images/02-baroque.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*uEYZzXF5O9l9huDmoxsHNQ.png",
       "medium_id": "1*uEYZzXF5O9l9huDmoxsHNQ.png",
       "category": "classical-ornamental"
@@ -123,7 +258,7 @@
         "soft",
         "futuristic"
       ],
-      "image": "references/images/03-aurora.jpg",
+      "image": "images/03-aurora.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*UxV_n0HmNpvBPfM68mdieA.png",
       "medium_id": "1*UxV_n0HmNpvBPfM68mdieA.png",
       "category": "modern-tech"
@@ -159,7 +294,7 @@
         "pastel",
         "calm"
       ],
-      "image": "references/images/04-ethereal.jpg",
+      "image": "images/04-ethereal.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*ta2vQckMnfs7l05oc2d_NA.png",
       "medium_id": "1*ta2vQckMnfs7l05oc2d_NA.png",
       "category": "nature-wellness"
@@ -194,7 +329,7 @@
         "delicate",
         "luxury"
       ],
-      "image": "references/images/05-filigree.jpg",
+      "image": "images/05-filigree.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*s38hZiFuA5mKsCiRWFBupg.png",
       "medium_id": "1*s38hZiFuA5mKsCiRWFBupg.png",
       "category": "classical-ornamental"
@@ -228,7 +363,7 @@
         "classical",
         "ornamental"
       ],
-      "image": "references/images/06-acanthus.jpg",
+      "image": "images/06-acanthus.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*Wv3vjM0btR4DcvswArRLYg.png",
       "medium_id": "1*Wv3vjM0btR4DcvswArRLYg.png",
       "category": "classical-ornamental"
@@ -263,7 +398,7 @@
         "friendly",
         "character"
       ],
-      "image": "references/images/07-anthropomorphic.jpg",
+      "image": "images/07-anthropomorphic.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*EJeuFFiZN-RBI0cVymULIw.png",
       "medium_id": "1*EJeuFFiZN-RBI0cVymULIw.png",
       "category": "editorial-brand"
@@ -297,7 +432,7 @@
         "8bit",
         "nostalgia"
       ],
-      "image": "references/images/08-pixel-art.jpg",
+      "image": "images/08-pixel-art.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*rEzNQP5u59qs7-XnDLhN-w.png",
       "medium_id": "1*rEzNQP5u59qs7-XnDLhN-w.png",
       "category": "retro-nostalgia"
@@ -332,7 +467,7 @@
         "raw",
         "ideation"
       ],
-      "image": "references/images/09-conceptual-sketch.jpg",
+      "image": "images/09-conceptual-sketch.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*aSt7lvokcQha1FjG7F7HsA.png",
       "medium_id": "1*aSt7lvokcQha1FjG7F7HsA.png",
       "category": "experimental"
@@ -368,7 +503,7 @@
         "minimal",
         "serif"
       ],
-      "image": "references/images/10-luxury-typography.jpg",
+      "image": "images/10-luxury-typography.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*42WMcAXoLy5yuDx6eczBZQ.png",
       "medium_id": "1*42WMcAXoLy5yuDx6eczBZQ.png",
       "category": "editorial-brand"
@@ -404,7 +539,7 @@
         "natural",
         "scandinavian"
       ],
-      "image": "references/images/11-japandi.jpg",
+      "image": "images/11-japandi.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*9P9bOBn5OecNi3hf7L1ItQ.png",
       "medium_id": "1*9P9bOBn5OecNi3hf7L1ItQ.png",
       "category": "nature-wellness"
@@ -440,7 +575,7 @@
         "playful",
         "80s"
       ],
-      "image": "references/images/12-memphis.jpg",
+      "image": "images/12-memphis.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*9GhGsesbTAgI-PjZ6EDBTg.png",
       "medium_id": "1*9GhGsesbTAgI-PjZ6EDBTg.png",
       "category": "retro-nostalgia"
@@ -476,7 +611,7 @@
         "textured",
         "free-spirited"
       ],
-      "image": "references/images/13-bohemian.jpg",
+      "image": "images/13-bohemian.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*V5Y7XjLsDoGGRw1-6MBiJw.png",
       "medium_id": "1*V5Y7XjLsDoGGRw1-6MBiJw.png",
       "category": "cultural-folk"
@@ -511,7 +646,7 @@
         "pastel",
         "romantic"
       ],
-      "image": "references/images/14-shabby-chic.jpg",
+      "image": "images/14-shabby-chic.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*BnYQjwg5Cmedw2kf0hGqkA.png",
       "medium_id": "1*BnYQjwg5Cmedw2kf0hGqkA.png",
       "category": "cultural-folk"
@@ -546,7 +681,7 @@
         "nature",
         "wholesome"
       ],
-      "image": "references/images/15-farmhouse-cottagecore.jpg",
+      "image": "images/15-farmhouse-cottagecore.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*-2PAffHn1ABeGuGwSUiWxA.png",
       "medium_id": "1*-2PAffHn1ABeGuGwSUiWxA.png",
       "category": "nature-wellness"
@@ -581,7 +716,7 @@
         "historical",
         "gilded"
       ],
-      "image": "references/images/16-victorian.jpg",
+      "image": "images/16-victorian.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*hBNX948eYbHpf0gN6ey4vQ.png",
       "medium_id": "1*hBNX948eYbHpf0gN6ey4vQ.png",
       "category": "classical-ornamental"
@@ -618,7 +753,7 @@
         "1920s",
         "gold"
       ],
-      "image": "references/images/17-art-deco.jpg",
+      "image": "images/17-art-deco.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*GwFi-NcfsrbDz82gh5rq5A.png",
       "medium_id": "1*GwFi-NcfsrbDz82gh5rq5A.png",
       "category": "classical-ornamental"
@@ -653,7 +788,7 @@
         "decorative",
         "flowing"
       ],
-      "image": "references/images/18-art-nouveau.jpg",
+      "image": "images/18-art-nouveau.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*Q2WpCgvg4HeFEZC__64C0A.png",
       "medium_id": "1*Q2WpCgvg4HeFEZC__64C0A.png",
       "category": "classical-ornamental"
@@ -689,7 +824,7 @@
         "desert",
         "occult"
       ],
-      "image": "references/images/19-mystical-western.jpg",
+      "image": "images/19-mystical-western.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*lDmez9zOXqINXWB69buokQ.png",
       "medium_id": "1*lDmez9zOXqINXWB69buokQ.png",
       "category": "cultural-folk"
@@ -723,7 +858,7 @@
         "loud",
         "retro"
       ],
-      "image": "references/images/20-kitsch.jpg",
+      "image": "images/20-kitsch.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*5FRf7SYTG7qzvxDL87GT5A.png",
       "medium_id": "1*5FRf7SYTG7qzvxDL87GT5A.png",
       "category": "retro-nostalgia"
@@ -758,7 +893,7 @@
         "metallic",
         "nostalgia"
       ],
-      "image": "references/images/21-y2k.jpg",
+      "image": "images/21-y2k.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*nJjV1gzAE3QICYjN6pD5aw.png",
       "medium_id": "1*nJjV1gzAE3QICYjN6pD5aw.png",
       "category": "retro-nostalgia"
@@ -794,7 +929,7 @@
         "modernist",
         "functional"
       ],
-      "image": "references/images/22-bauhaus.jpg",
+      "image": "images/22-bauhaus.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*S8Y9XzSmHa5z4s16lCv4-w.png",
       "medium_id": "1*S8Y9XzSmHa5z4s16lCv4-w.png",
       "category": "editorial-brand"
@@ -828,7 +963,7 @@
         "unrefined",
         "stark"
       ],
-      "image": "references/images/23-brutalism.jpg",
+      "image": "images/23-brutalism.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*qf7OAYNj7D4aOrUKZyrmnA.png",
       "medium_id": "1*qf7OAYNj7D4aOrUKZyrmnA.png",
       "category": "experimental"
@@ -863,7 +998,7 @@
         "hacker",
         "sci-fi"
       ],
-      "image": "references/images/24-cybercore.jpg",
+      "image": "images/24-cybercore.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*naW_8-_2BqaIS5GGDSMB3A.png",
       "medium_id": "1*naW_8-_2BqaIS5GGDSMB3A.png",
       "category": "modern-tech"
@@ -898,7 +1033,7 @@
         "retro-futuristic",
         "vhs"
       ],
-      "image": "references/images/25-synthwave.jpg",
+      "image": "images/25-synthwave.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*Rj8SqwCD7PXlaBWYfojPPw.png",
       "medium_id": "1*Rj8SqwCD7PXlaBWYfojPPw.png",
       "category": "retro-nostalgia"
@@ -934,7 +1069,7 @@
         "glitch",
         "ironic"
       ],
-      "image": "references/images/26-vaporwave.jpg",
+      "image": "images/26-vaporwave.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*siu7RvIYDCZK-dPGIahjEA.png",
       "medium_id": "1*siu7RvIYDCZK-dPGIahjEA.png",
       "category": "retro-nostalgia"
@@ -969,7 +1104,7 @@
         "comic",
         "loud"
       ],
-      "image": "references/images/27-pop-art.jpg",
+      "image": "images/27-pop-art.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*kWtyTXv40D_YkGG_NDtqug.png",
       "medium_id": "1*kWtyTXv40D_YkGG_NDtqug.png",
       "category": "editorial-brand"
@@ -1005,7 +1140,7 @@
         "clean",
         "organized"
       ],
-      "image": "references/images/28-bento-box.jpg",
+      "image": "images/28-bento-box.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*kbKkWXndZp0p1hNfey1zcQ.png",
       "medium_id": "1*kbKkWXndZp0p1hNfey1zcQ.png",
       "category": "digital-ui"
@@ -1040,7 +1175,7 @@
         "expressive",
         "raw"
       ],
-      "image": "references/images/29-graffiti.jpg",
+      "image": "images/29-graffiti.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*LZCZ0juJHhhURNHKPddlrg.png",
       "medium_id": "1*LZCZ0juJHhhURNHKPddlrg.png",
       "category": "cultural-folk"
@@ -1074,7 +1209,7 @@
         "contrast",
         "cinematic"
       ],
-      "image": "references/images/30-tenebrism.jpg",
+      "image": "images/30-tenebrism.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*KWvAy2WB2doKlF1m7wLBbQ.png",
       "medium_id": "1*KWvAy2WB2doKlF1m7wLBbQ.png",
       "category": "classical-ornamental"
@@ -1108,7 +1243,7 @@
         "ornate",
         "mysterious"
       ],
-      "image": "references/images/31-gothic.jpg",
+      "image": "images/31-gothic.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*GO74m3-RY53ZZ8BgGzSgPg.png",
       "medium_id": "1*GO74m3-RY53ZZ8BgGzSgPg.png",
       "category": "classical-ornamental"
@@ -1142,7 +1277,7 @@
         "artistic",
         "impressionist"
       ],
-      "image": "references/images/32-pointillism.jpg",
+      "image": "images/32-pointillism.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*RVOqP4oRboZkcDzxbpwb2g.png",
       "medium_id": "1*RVOqP4oRboZkcDzxbpwb2g.png",
       "category": "experimental"
@@ -1177,7 +1312,7 @@
         "experimental",
         "tactile"
       ],
-      "image": "references/images/33-mixed-media.jpg",
+      "image": "images/33-mixed-media.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*YnsCRlK6L-pnRW56ulhDoA.png",
       "medium_id": "1*YnsCRlK6L-pnRW56ulhDoA.png",
       "category": "experimental"
@@ -1212,7 +1347,7 @@
         "brass",
         "retro-futuristic"
       ],
-      "image": "references/images/34-steampunk.jpg",
+      "image": "images/34-steampunk.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*SGCmdHD416ZInzUq2QKXxw.png",
       "medium_id": "1*SGCmdHD416ZInzUq2QKXxw.png",
       "category": "retro-nostalgia"
@@ -1247,7 +1382,7 @@
         "playful",
         "japanese"
       ],
-      "image": "references/images/35-kawaii.jpg",
+      "image": "images/35-kawaii.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*fuMP65hHlwRzPKdP9b0IuA.png",
       "medium_id": "1*fuMP65hHlwRzPKdP9b0IuA.png",
       "category": "cultural-folk"
@@ -1281,7 +1416,7 @@
         "pink",
         "delicate"
       ],
-      "image": "references/images/36-coquette.jpg",
+      "image": "images/36-coquette.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*5eKIhEOwj9dW9Mw1dWGkJw.png",
       "medium_id": "1*5eKIhEOwj9dW9Mw1dWGkJw.png",
       "category": "editorial-brand"
@@ -1315,7 +1450,7 @@
         "abstract",
         "experimental"
       ],
-      "image": "references/images/37-surrealism.jpg",
+      "image": "images/37-surrealism.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*pqgyDSiJ1BX7DzIUWiyzkg.png",
       "medium_id": "1*pqgyDSiJ1BX7DzIUWiyzkg.png",
       "category": "experimental"
@@ -1351,7 +1486,7 @@
         "industrial",
         "clear"
       ],
-      "image": "references/images/38-utilitarian.jpg",
+      "image": "images/38-utilitarian.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*HNjciQGEQdfkA1WP5a6iHw.png",
       "medium_id": "1*HNjciQGEQdfkA1WP5a6iHw.png",
       "category": "digital-ui"
@@ -1386,7 +1521,7 @@
         "optimistic",
         "geometric"
       ],
-      "image": "references/images/39-mid-century.jpg",
+      "image": "images/39-mid-century.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*e4ZxrtMLMzB_RzrlBlY3kA.png",
       "medium_id": "1*e4ZxrtMLMzB_RzrlBlY3kA.png",
       "category": "retro-nostalgia"
@@ -1421,7 +1556,7 @@
         "nostalgic",
         "personal"
       ],
-      "image": "references/images/40-scrapbook.jpg",
+      "image": "images/40-scrapbook.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*t0QFQdSUtYxARSJYsxXA2Q.png",
       "medium_id": "1*t0QFQdSUtYxARSJYsxXA2Q.png",
       "category": "cultural-folk"
@@ -1456,7 +1591,7 @@
         "frutiger",
         "ui"
       ],
-      "image": "references/images/41-neo-frutiger-aero.jpg",
+      "image": "images/41-neo-frutiger-aero.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*zMwb_Ko4Cm-epVrG5pCYlQ.png",
       "medium_id": "1*zMwb_Ko4Cm-epVrG5pCYlQ.png",
       "category": "modern-tech"
@@ -1491,7 +1626,7 @@
         "mystical",
         "dark"
       ],
-      "image": "references/images/42-dark-magic-academia.jpg",
+      "image": "images/42-dark-magic-academia.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*L6K3gpPQTOZfA5dMF0yEwQ.png",
       "medium_id": "1*L6K3gpPQTOZfA5dMF0yEwQ.png",
       "category": "cultural-folk"
@@ -1526,7 +1661,7 @@
         "literary",
         "refined"
       ],
-      "image": "references/images/43-light-academia.jpg",
+      "image": "images/43-light-academia.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*jNHM6js6YXamgCIXiGudCA.png",
       "medium_id": "1*jNHM6js6YXamgCIXiGudCA.png",
       "category": "editorial-brand"
@@ -1561,7 +1696,7 @@
         "calm",
         "japanese"
       ],
-      "image": "references/images/44-wabi-sabi.jpg",
+      "image": "images/44-wabi-sabi.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*5jift7Opn3NWJ56KI176bw.png",
       "medium_id": "1*5jift7Opn3NWJ56KI176bw.png",
       "category": "nature-wellness"
@@ -1596,7 +1731,7 @@
         "rugged",
         "heritage"
       ],
-      "image": "references/images/45-south-west-wild-west.jpg",
+      "image": "images/45-south-west-wild-west.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*BMyN7Ev6v8q4Xyn8p_kmWQ.png",
       "medium_id": "1*BMyN7Ev6v8q4Xyn8p_kmWQ.png",
       "category": "cultural-folk"
@@ -1632,7 +1767,7 @@
         "coastal",
         "fresh"
       ],
-      "image": "references/images/46-nautical.jpg",
+      "image": "images/46-nautical.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*Gh5cuIGOTQTfPtfSqvtedg.png",
       "medium_id": "1*Gh5cuIGOTQTfPtfSqvtedg.png",
       "category": "cultural-folk"
@@ -1665,7 +1800,7 @@
         "pictogram",
         "clever"
       ],
-      "image": "references/images/47-rebus.jpg",
+      "image": "images/47-rebus.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*Ar__xwhpZR9cabxsHQgb7Q.png",
       "medium_id": "1*Ar__xwhpZR9cabxsHQgb7Q.png",
       "category": "editorial-brand"
@@ -1701,7 +1836,7 @@
         "transparent",
         "ui"
       ],
-      "image": "references/images/48-glassmorphism.jpg",
+      "image": "images/48-glassmorphism.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*yLvPd28mq2bTq551wEzvdQ.png",
       "medium_id": "1*yLvPd28mq2bTq551wEzvdQ.png",
       "category": "digital-ui"
@@ -1735,7 +1870,7 @@
         "modular",
         "experimental"
       ],
-      "image": "references/images/49-modular-typography.jpg",
+      "image": "images/49-modular-typography.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*e8QZt5jnLuRh6EvOy2bBLA.png",
       "medium_id": "1*e8QZt5jnLuRh6EvOy2bBLA.png",
       "category": "editorial-brand"
@@ -1770,7 +1905,7 @@
         "structured",
         "ui"
       ],
-      "image": "references/images/50-neo-brutalism.jpg",
+      "image": "images/50-neo-brutalism.jpg",
       "image_source": "https://miro.medium.com/v2/resize:fit:1400/1*dXI6DY9uQYnYrYah1goQZQ.png",
       "medium_id": "1*dXI6DY9uQYnYrYah1goQZQ.png",
       "category": "digital-ui"
@@ -1811,7 +1946,7 @@
         "dense",
         "vibrant"
       ],
-      "image": "references/images/51-madhubani.jpg",
+      "image": "images/51-madhubani.jpg",
       "image_source": "generated-reference-card",
       "medium_id": null
     },
@@ -1850,7 +1985,7 @@
         "minimal",
         "maharashtra"
       ],
-      "image": "references/images/52-warli.jpg",
+      "image": "images/52-warli.jpg",
       "image_source": "generated-reference-card",
       "medium_id": null
     },
@@ -1888,7 +2023,7 @@
         "madhya-pradesh",
         "dots"
       ],
-      "image": "references/images/53-gond.jpg",
+      "image": "images/53-gond.jpg",
       "image_source": "generated-reference-card",
       "medium_id": null
     },
@@ -1926,7 +2061,7 @@
         "indigo",
         "hand-drawn"
       ],
-      "image": "references/images/54-kalamkari.jpg",
+      "image": "images/54-kalamkari.jpg",
       "image_source": "generated-design-reference",
       "medium_id": null,
       "image_credit": {
@@ -1968,7 +2103,7 @@
         "bordered",
         "flat"
       ],
-      "image": "references/images/55-pattachitra.jpg",
+      "image": "images/55-pattachitra.jpg",
       "image_source": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -2010,7 +2145,7 @@
         "ornate",
         "jewel-tone"
       ],
-      "image": "references/images/56-pichwai.jpg",
+      "image": "images/56-pichwai.jpg",
       "image_source": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA5L21ldDY1NTc2LWltYWdlLmpwZw.jpg",
       "medium_id": null,
       "image_credit": {
@@ -2054,7 +2189,7 @@
         "gold",
         "courtly"
       ],
-      "image": "references/images/57-mughal-miniature.jpg",
+      "image": "images/57-mughal-miniature.jpg",
       "image_source": "generated-reference-card",
       "medium_id": null
     },
@@ -2092,7 +2227,7 @@
         "sacred",
         "embossed"
       ],
-      "image": "references/images/58-tanjore.jpg",
+      "image": "images/58-tanjore.jpg",
       "image_source": "https://live.staticflickr.com/1796/43993062231_1ae8ec2c68_b.jpg",
       "medium_id": null,
       "image_credit": {
@@ -2136,7 +2271,7 @@
         "festival",
         "ephemeral"
       ],
-      "image": "references/images/59-rangoli-kolam.jpg",
+      "image": "images/59-rangoli-kolam.jpg",
       "image_source": "https://live.staticflickr.com/54/145176457_1a8ef6d0c5_b.jpg",
       "medium_id": null,
       "image_credit": {
@@ -2180,7 +2315,7 @@
         "repeat",
         "indigo"
       ],
-      "image": "references/images/60-block-print.jpg",
+      "image": "images/60-block-print.jpg",
       "image_source": "generated-reference-card",
       "medium_id": null
     },
@@ -2218,7 +2353,7 @@
         "classical",
         "spiritual"
       ],
-      "image": "references/images/61-kerala-mural.jpg",
+      "image": "images/61-kerala-mural.jpg",
       "image_source": "generated-reference-card",
       "medium_id": null
     },
@@ -2256,7 +2391,7 @@
         "narrative",
         "folk"
       ],
-      "image": "references/images/62-phad.jpg",
+      "image": "images/62-phad.jpg",
       "image_source": "generated-design-reference",
       "medium_id": null,
       "image_credit": {
@@ -2298,7 +2433,7 @@
         "graphic",
         "satirical"
       ],
-      "image": "references/images/63-kalighat.jpg",
+      "image": "images/63-kalighat.jpg",
       "image_source": "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -2340,7 +2475,7 @@
         "jali",
         "grand"
       ],
-      "image": "references/images/64-indo-saracenic.jpg",
+      "image": "images/64-indo-saracenic.jpg",
       "image_source": "https://live.staticflickr.com/5194/8410886529_fd9ae52206_b.jpg",
       "medium_id": null,
       "image_credit": {
@@ -2385,7 +2520,7 @@
         "bilingual",
         "bold"
       ],
-      "image": "references/images/65-contemporary-desi.jpg",
+      "image": "images/65-contemporary-desi.jpg",
       "image_source": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -2429,7 +2564,7 @@
         "gold",
         "silk"
       ],
-      "image": "references/images/66-banarasi-textile.jpg",
+      "image": "images/66-banarasi-textile.jpg",
       "image_source": "generated-reference-card",
       "medium_id": null
     },
@@ -2467,7 +2602,7 @@
         "geometry",
         "resist-dye"
       ],
-      "image": "references/images/67-ajrakh.jpg",
+      "image": "images/67-ajrakh.jpg",
       "image_source": "generated-reference-card",
       "medium_id": null
     },
@@ -2505,7 +2640,7 @@
         "gopuram",
         "stone"
       ],
-      "image": "references/images/68-dravidian-temple.jpg",
+      "image": "images/68-dravidian-temple.jpg",
       "image_source": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -2549,7 +2684,7 @@
         "tactile",
         "minimal"
       ],
-      "image": "references/images/69-neumorphism.jpg",
+      "image": "images/69-neumorphism.jpg",
       "image_source": "generated-design-reference",
       "medium_id": null,
       "image_credit": {
@@ -2591,7 +2726,7 @@
         "playful",
         "tactile"
       ],
-      "image": "references/images/70-claymorphism.jpg",
+      "image": "images/70-claymorphism.jpg",
       "image_source": "generated-design-reference",
       "medium_id": null,
       "image_credit": {
@@ -2633,7 +2768,7 @@
         "premium",
         "blur"
       ],
-      "image": "references/images/71-liquid-glass.jpg",
+      "image": "images/71-liquid-glass.jpg",
       "image_source": "https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -2677,7 +2812,7 @@
         "xr",
         "depth"
       ],
-      "image": "references/images/72-spatial-ui.jpg",
+      "image": "images/72-spatial-ui.jpg",
       "image_source": "generated-design-reference",
       "medium_id": null,
       "image_credit": {
@@ -2718,7 +2853,7 @@
         "android",
         "system"
       ],
-      "image": "references/images/73-material-you.jpg",
+      "image": "images/73-material-you.jpg",
       "image_source": "generated-design-reference",
       "medium_id": null,
       "image_credit": {
@@ -2759,7 +2894,7 @@
         "enterprise",
         "desktop"
       ],
-      "image": "references/images/74-fluent-design.jpg",
+      "image": "images/74-fluent-design.jpg",
       "image_source": "generated-design-reference",
       "medium_id": null,
       "image_credit": {
@@ -2800,7 +2935,7 @@
         "structured",
         "usable"
       ],
-      "image": "references/images/75-soft-brutalism.jpg",
+      "image": "images/75-soft-brutalism.jpg",
       "image_source": "generated-design-reference",
       "medium_id": null,
       "image_credit": {
@@ -2842,7 +2977,7 @@
         "hacker",
         "dev"
       ],
-      "image": "references/images/76-terminal-cli.jpg",
+      "image": "images/76-terminal-cli.jpg",
       "image_source": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -2886,7 +3021,7 @@
         "sci-fi",
         "foil"
       ],
-      "image": "references/images/77-holographic-ui.jpg",
+      "image": "images/77-holographic-ui.jpg",
       "image_source": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -2929,7 +3064,7 @@
         "scroll",
         "performative"
       ],
-      "image": "references/images/78-kinetic-ui.jpg",
+      "image": "images/78-kinetic-ui.jpg",
       "image_source": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -2973,7 +3108,7 @@
         "grain",
         "spotlight"
       ],
-      "image": "references/images/79-dark-cinematic.jpg",
+      "image": "images/79-dark-cinematic.jpg",
       "image_source": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3016,7 +3151,7 @@
         "ambient",
         "ai"
       ],
-      "image": "references/images/80-generative-ai-aesthetic.jpg",
+      "image": "images/80-generative-ai-aesthetic.jpg",
       "image_source": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3059,7 +3194,7 @@
         "bitmap",
         "nostalgia"
       ],
-      "image": "references/images/81-retro-computing.jpg",
+      "image": "images/81-retro-computing.jpg",
       "image_source": "https://images.rawpixel.com/image_png_1300/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA1L2pvYjcyOS0wNTYtcC5wbmc.png",
       "medium_id": null,
       "image_credit": {
@@ -3103,7 +3238,7 @@
         "3d",
         "saas"
       ],
-      "image": "references/images/82-isometric-tech.jpg",
+      "image": "images/82-isometric-tech.jpg",
       "image_source": "https://coimages.sciencemuseumgroup.org.uk/115/575/large_ds100924.jpg",
       "medium_id": null,
       "image_credit": {
@@ -3147,7 +3282,7 @@
         "clear",
         "system"
       ],
-      "image": "references/images/83-flat-design-2.jpg",
+      "image": "images/83-flat-design-2.jpg",
       "image_source": "generated-design-reference",
       "medium_id": null,
       "image_credit": {
@@ -3189,7 +3324,7 @@
         "campaign",
         "bold"
       ],
-      "image": "references/images/84-duotone-digital.jpg",
+      "image": "images/84-duotone-digital.jpg",
       "image_source": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3233,7 +3368,7 @@
         "helvetica",
         "modernist"
       ],
-      "image": "references/images/85-swiss-style.jpg",
+      "image": "images/85-swiss-style.jpg",
       "image_source": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3277,7 +3412,7 @@
         "hygge",
         "calm"
       ],
-      "image": "references/images/86-scandinavian-minimal.jpg",
+      "image": "images/86-scandinavian-minimal.jpg",
       "image_source": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3321,7 +3456,7 @@
         "calm",
         "green"
       ],
-      "image": "references/images/87-biophilic.jpg",
+      "image": "images/87-biophilic.jpg",
       "image_source": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3363,7 +3498,7 @@
         "ornament",
         "expressive"
       ],
-      "image": "references/images/88-maximalism.jpg",
+      "image": "images/88-maximalism.jpg",
       "image_source": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3407,7 +3542,7 @@
         "fluorescent",
         "zine"
       ],
-      "image": "references/images/89-risograph.jpg",
+      "image": "images/89-risograph.jpg",
       "image_source": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3449,7 +3584,7 @@
         "cultural",
         "futurist"
       ],
-      "image": "references/images/90-afrofuturism.jpg",
+      "image": "images/90-afrofuturism.jpg",
       "image_source": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3491,7 +3626,7 @@
         "wave",
         "flat"
       ],
-      "image": "references/images/91-ukiyo-e.jpg",
+      "image": "images/91-ukiyo-e.jpg",
       "image_source": "https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3535,7 +3670,7 @@
         "montage",
         "urgent"
       ],
-      "image": "references/images/92-constructivism.jpg",
+      "image": "images/92-constructivism.jpg",
       "image_source": "generated-design-reference",
       "medium_id": null,
       "image_credit": {
@@ -3576,7 +3711,7 @@
         "optical",
         "festival"
       ],
-      "image": "references/images/93-psychedelic.jpg",
+      "image": "images/93-psychedelic.jpg",
       "image_source": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3620,7 +3755,7 @@
         "story",
         "curated"
       ],
-      "image": "references/images/94-editorial-magazine.jpg",
+      "image": "images/94-editorial-magazine.jpg",
       "image_source": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3664,7 +3799,7 @@
         "friendly",
         "modern"
       ],
-      "image": "references/images/95-soft-pastel-modern.jpg",
+      "image": "images/95-soft-pastel-modern.jpg",
       "image_source": "https://images.unsplash.com/photo-1615529328331-f8917597711f?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3708,7 +3843,7 @@
         "saas",
         "characters"
       ],
-      "image": "references/images/96-memphis-illustration.jpg",
+      "image": "images/96-memphis-illustration.jpg",
       "image_source": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3750,7 +3885,7 @@
         "tactile",
         "heritage"
       ],
-      "image": "references/images/97-letterpress.jpg",
+      "image": "images/97-letterpress.jpg",
       "image_source": "https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3794,7 +3929,7 @@
         "sun",
         "leisure"
       ],
-      "image": "references/images/98-mediterranean.jpg",
+      "image": "images/98-mediterranean.jpg",
       "image_source": "https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3836,7 +3971,7 @@
         "resort",
         "lush"
       ],
-      "image": "references/images/99-tropical-modern.jpg",
+      "image": "images/99-tropical-modern.jpg",
       "image_source": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -3880,7 +4015,7 @@
         "disruptive",
         "raw"
       ],
-      "image": "references/images/100-anti-design.jpg",
+      "image": "images/100-anti-design.jpg",
       "image_source": "https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=1400&q=80",
       "medium_id": null,
       "image_credit": {
@@ -4581,4 +4716,253 @@
       "dravidian-temple"
     ]
   }
-}
+}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="eyebrow">Design DNA · 100 visual styles</div>
+      <h1>Design DNA</h1>
+      <p class="lede">
+        Named aesthetics for websites, UI, branding, and AI prompts — including the original 50,
+        a deep <strong>Indian heritage</strong> set, modern tech systems, and global classics.
+        Filter by category or domain to match health, finance, culture, SaaS, and more.
+      </p>
+      <div class="meta" id="sourceMeta">Loading catalog…</div>
+      <div class="cat-pills" id="catPills"></div>
+    </header>
+  </div>
+
+  <div class="toolbar">
+    <div class="wrap toolbar-inner">
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search styles, moods, motifs, India, glass…" />
+        <select id="category"><option value="">All categories</option></select>
+        <select id="domain"><option value="">All domains</option></select>
+        <select id="tag"><option value="">All tags</option></select>
+        <button type="button" class="ghost" id="reset">Reset</button>
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <section class="grid" id="grid" aria-live="polite"></section>
+  </main>
+
+  <div class="wrap">
+    <footer>
+      Skill: <code>design-dna</code> · <a href="https://himanshumohanty-git24.github.io/design-dna-skill/">Live catalog</a> · Original 50 from UX Planet / Himanshu Bhardwaj.
+      Styles 51–100 added for Indian heritage, modern tech, and global languages; their reference cards are generated DNA summaries.
+    </footer>
+  </div>
+
+  <dialog id="detail">
+    <div class="dlg">
+      <div class="dlg-img"><img id="dImg" alt="" /></div>
+      <div class="dlg-body">
+        <div class="close-row">
+          <div class="num" id="dNum"></div>
+          <button type="button" class="ghost" id="closeDlg">Close</button>
+        </div>
+        <h3 id="dTitle"></h3>
+        <p id="dMood"></p>
+        <p id="dDesc"></p>
+        <h4>Core elements</h4>
+        <ul id="dElements"></ul>
+        <h4>Best for</h4>
+        <ul id="dBest"></ul>
+        <h4>Domains & tags</h4>
+        <div class="chips" id="dDomains"></div>
+        <h4>Prompt starter</h4>
+        <p id="dPrompt"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+    const CAT_LABELS = {
+      "indian-heritage": "Indian Heritage",
+      "modern-tech": "Modern Tech",
+      "digital-ui": "Digital UI",
+      "classical-ornamental": "Classical",
+      "nature-wellness": "Nature & Wellness",
+      "cultural-folk": "Cultural & Folk",
+      "editorial-brand": "Editorial & Brand",
+      "retro-nostalgia": "Retro",
+      "experimental": "Experimental",
+    };
+
+    const state = { styles: [], source: null, activePill: "" };
+    const el = {
+      grid: document.getElementById("grid"),
+      search: document.getElementById("search"),
+      category: document.getElementById("category"),
+      domain: document.getElementById("domain"),
+      tag: document.getElementById("tag"),
+      reset: document.getElementById("reset"),
+      stats: document.getElementById("stats"),
+      sourceMeta: document.getElementById("sourceMeta"),
+      catPills: document.getElementById("catPills"),
+      detail: document.getElementById("detail"),
+      closeDlg: document.getElementById("closeDlg"),
+    };
+
+    function imgPath(rel) {
+      return `images/${rel.split("/").pop()}`;
+    }
+
+    function fillSelect(select, values) {
+      values.forEach((v) => {
+        const opt = document.createElement("option");
+        opt.value = v;
+        opt.textContent = CAT_LABELS[v] || v;
+        select.appendChild(opt);
+      });
+    }
+
+    function matches(style, q, category, domain, tag) {
+      if (category && style.category !== category) return false;
+      if (domain && !(style.domains || []).includes(domain)) return false;
+      if (tag && !(style.tags || []).includes(tag)) return false;
+      if (!q) return true;
+      const hay = [
+        style.name, style.slug, style.description, style.mood, style.category,
+        ...(style.core_elements || []), ...(style.best_for || []),
+        ...(style.domains || []), ...(style.tags || []),
+      ].join(" ").toLowerCase();
+      return hay.includes(q);
+    }
+
+    function catClass(cat) {
+      if (cat === "indian-heritage") return "india";
+      if (cat === "modern-tech" || cat === "digital-ui") return "tech";
+      return "";
+    }
+
+    function render() {
+      const q = el.search.value.trim().toLowerCase();
+      const category = el.category.value || state.activePill;
+      const domain = el.domain.value;
+      const tag = el.tag.value;
+      const list = state.styles.filter((s) => matches(s, q, category, domain, tag));
+      el.stats.innerHTML = `<span><strong>${list.length}</strong> of ${state.styles.length} styles</span>` +
+        (category ? `<span>Category: <strong>${CAT_LABELS[category] || category}</strong></span>` : "");
+
+      if (!list.length) {
+        el.grid.innerHTML = `<div class="empty">No styles match those filters.</div>`;
+        return;
+      }
+
+      el.grid.innerHTML = list.map((s, i) => {
+        const cc = catClass(s.category);
+        return `
+        <article class="card" style="animation-delay:${Math.min(i, 14) * 28}ms" data-id="${s.id}">
+          <div class="thumb"><img loading="lazy" src="${imgPath(s.image)}" alt="${s.name} reference" /></div>
+          <div class="body">
+            <div class="num ${cc}">Style ${String(s.id).padStart(2, "0")} · ${CAT_LABELS[s.category] || s.category}</div>
+            <h2>${s.name}</h2>
+            <p class="mood">${s.mood}</p>
+            <div class="chips">
+              <span class="chip cat ${cc}">${CAT_LABELS[s.category] || s.category}</span>
+              ${(s.domains || []).slice(0, 2).map((d) => `<span class="chip">${d}</span>`).join("")}
+              ${(s.tags || []).slice(0, 1).map((t) => `<span class="chip tag">${t}</span>`).join("")}
+            </div>
+          </div>
+        </article>`;
+      }).join("");
+    }
+
+    function openDetail(id) {
+      const s = state.styles.find((x) => x.id === id);
+      if (!s) return;
+      document.getElementById("dNum").textContent = `Style ${String(s.id).padStart(2, "0")} · ${s.slug} · ${CAT_LABELS[s.category] || s.category}`;
+      document.getElementById("dTitle").textContent = s.name;
+      document.getElementById("dMood").textContent = s.mood;
+      document.getElementById("dDesc").textContent = s.description;
+      document.getElementById("dImg").src = imgPath(s.image);
+      document.getElementById("dImg").alt = `${s.name} reference`;
+      document.getElementById("dElements").innerHTML = s.core_elements.map((e) => `<li>${e}</li>`).join("");
+      document.getElementById("dBest").innerHTML = s.best_for.map((e) => `<li>${e}</li>`).join("");
+      document.getElementById("dDomains").innerHTML =
+        (s.domains || []).map((d) => `<span class="chip">${d}</span>`).join("") +
+        (s.tags || []).map((t) => `<span class="chip tag">${t}</span>`).join("");
+      document.getElementById("dPrompt").textContent =
+        `${s.name} UI design for [product], featuring ${s.core_elements.slice(0, 3).join(", ")}, ${s.mood.toLowerCase()} mood`;
+      el.detail.showModal();
+    }
+
+    el.grid.addEventListener("click", (e) => {
+      const card = e.target.closest("article.card");
+      if (card) openDetail(Number(card.dataset.id));
+    });
+    el.closeDlg.addEventListener("click", () => el.detail.close());
+    el.detail.addEventListener("click", (e) => { if (e.target === el.detail) el.detail.close(); });
+
+    ["input", "change"].forEach((evt) => {
+      el.search.addEventListener(evt, render);
+      el.category.addEventListener(evt, () => {
+        state.activePill = el.category.value;
+        [...el.catPills.querySelectorAll(".pill")].forEach((p) => {
+          p.classList.toggle("active", p.dataset.cat === state.activePill);
+        });
+        render();
+      });
+      el.domain.addEventListener(evt, render);
+      el.tag.addEventListener(evt, render);
+    });
+
+    el.reset.addEventListener("click", () => {
+      el.search.value = "";
+      el.category.value = "";
+      el.domain.value = "";
+      el.tag.value = "";
+      state.activePill = "";
+      [...el.catPills.querySelectorAll(".pill")].forEach((p) => p.classList.remove("active"));
+      render();
+    });
+
+    function boot(data) {
+      state.styles = data.styles;
+      state.source = data.source;
+      const expanded = data.source.expanded;
+      el.sourceMeta.innerHTML = `
+        <span>Base: <strong>${data.source.author}</strong> · ${data.source.publication}</span>
+        <a href="${data.source.url}" target="_blank" rel="noopener">Original article</a>
+        <span><strong>${data.styles.length}</strong> styles${expanded ? ` (+${expanded.added_count} expanded)` : ""}</span>
+      `;
+      const categories = [...new Set(data.styles.map((s) => s.category).filter(Boolean))].sort();
+      const domains = [...new Set(data.styles.flatMap((s) => s.domains || []))].sort();
+      const tags = [...new Set(data.styles.flatMap((s) => s.tags || []))].sort();
+      fillSelect(el.category, categories);
+      fillSelect(el.domain, domains);
+      fillSelect(el.tag, tags);
+
+      const featured = ["", "indian-heritage", "modern-tech", "digital-ui", "nature-wellness", "classical-ornamental", "cultural-folk", "experimental"];
+      el.catPills.innerHTML = featured.map((c) => {
+        const label = c ? (CAT_LABELS[c] || c) : "All";
+        const cls = c === "indian-heritage" ? "india" : (c === "modern-tech" || c === "digital-ui" ? "tech" : "");
+        return `<button type="button" class="pill ${cls}" data-cat="${c}">${label}</button>`;
+      }).join("");
+      el.catPills.addEventListener("click", (e) => {
+        const btn = e.target.closest(".pill");
+        if (!btn) return;
+        state.activePill = btn.dataset.cat;
+        el.category.value = state.activePill;
+        [...el.catPills.querySelectorAll(".pill")].forEach((p) => p.classList.toggle("active", p === btn));
+        render();
+      });
+      render();
+    }
+
+    fetch("styles.json")
+      .then((r) => r.json())
+      .then(boot)
+      .catch(() => {
+        const embedded = document.getElementById("catalog-data");
+        if (embedded) boot(JSON.parse(embedded.textContent));
+        else el.sourceMeta.textContent = "Failed to load catalog.";
+      });
+  </script>
+</body>
+</html>
