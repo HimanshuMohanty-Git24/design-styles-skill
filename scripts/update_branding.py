@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-PUB = Path(r"D:\Devlopment\Design\publish\design-styles-skill")
+PUB = Path(__file__).resolve().parents[1]
 PAGES = "https://himanshumohanty-git24.github.io/design-dna-skill/"
 INSTALL = "npx skills add HimanshuMohanty-Git24/design-dna-skill@design-dna -g -y"
 
